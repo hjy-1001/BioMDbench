@@ -28,7 +28,7 @@ DEFAULT_TOOLBOX = "SPONGE"  # 默认工具箱
 DEFAULT_WORKSPACE_ID = None  # 默认工作空间ID，None表示个人空间
 
 # 超时配置
-MAX_WAIT_TIME = 60 * 60 * 1  # 任务完成最大等待时间（秒）
+MAX_WAIT_TIME = 12 * 60 * 60 * 1  # 任务完成最大等待时间（秒）
 CHECK_INTERVAL = 5   # 状态检查间隔（秒）
 
 # 演示任务配置

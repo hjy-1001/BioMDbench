@@ -1,0 +1,94 @@
+# Name: ATP
+# Created by ModelServer 0.9.12
+
+# model_server_result.job_id: AEplUbxXGV8OVz4ZK7NBcg
+# model_server_result.datetime_utc: 2026-02-24 06:40:32
+# model_server_result.server_version: 0.9.12
+# model_server_result.query_name: ligand
+# model_server_result.source_id: pdb-bcif
+# model_server_result.entry_id: 4b1y
+
+# model_server_params.name: atom_site
+# model_server_params.value: {"label_asym_id":"D","auth_seq_id":1377}
+
+# model_server_stats.io_time_ms: 39
+# model_server_stats.parse_time_ms: 8
+# model_server_stats.create_model_time_ms: 6
+# model_server_stats.query_time_ms: 232
+# model_server_stats.encode_time_ms: 1
+# model_server_stats.element_count: 31
+
+@<TRIPOS>MOLECULE
+ATP
+31 33 1
+****
+****
+
+@<TRIPOS>ATOM
+1 PG 11.705 3.825 16.962 P.3 1 ATP 0.000
+2 O1G 11.950 5.048 16.166 O.2 1 ATP 0.000
+3 O2G 12.999 3.325 17.678 O.3 1 ATP 0.000
+4 O3G 10.969 2.736 16.157 O.3 1 ATP 0.000
+5 PB 9.645 5.336 18.425 P.3 1 ATP 0.000
+6 O1B 9.657 6.298 17.211 O.2 1 ATP 0.000
+7 O2B 8.337 4.710 18.924 O.3 1 ATP 0.000
+8 O3B 10.713 4.223 18.194 O.3 1 ATP 0.000
+9 PA 10.139 7.647 20.124 P.3 1 ATP 0.000
+10 O1A 8.614 7.885 20.101 O.2 1 ATP 0.000
+11 O2A 11.065 8.590 19.315 O.3 1 ATP 0.000
+12 O3A 10.365 6.128 19.652 O.3 1 ATP 0.000
+13 O5' 10.635 7.597 21.591 O.3 1 ATP 0.000
+14 C5' 10.155 6.767 22.595 C.3 1 ATP 0.000
+15 C4' 11.235 6.393 23.590 C.3 1 ATP 0.000
+16 O4' 11.793 7.585 24.063 O.3 1 ATP 0.000
+17 C3' 10.838 5.568 24.784 C.3 1 ATP 0.000
+18 O3' 11.855 4.626 25.076 O.3 1 ATP 0.000
+19 C2' 10.786 6.513 25.836 C.3 1 ATP 0.000
+20 O2' 10.925 6.016 27.149 O.3 1 ATP 0.000
+21 C1' 11.851 7.509 25.456 C.3 1 ATP 0.000
+22 N9 11.687 8.826 26.051 N.ar 1 ATP 0.000
+23 C8 10.613 9.635 25.919 C.ar 1 ATP 0.000
+24 N7 10.824 10.752 26.622 N.ar 1 ATP 0.000
+25 C5 12.029 10.646 27.225 C.ar 1 ATP 0.000
+26 C6 12.766 11.461 28.068 C.ar 1 ATP 0.000
+27 N6 12.235 12.751 28.507 N.pl3 1 ATP 0.000
+28 N1 13.970 11.042 28.482 N.ar 1 ATP 0.000
+29 C2 14.457 9.849 28.103 C.ar 1 ATP 0.000
+30 N3 13.793 9.037 27.289 N.ar 1 ATP 0.000
+31 C4 12.578 9.418 26.853 C.ar 1 ATP 0.000
+@<TRIPOS>BOND
+1 1 2 2
+2 1 3 1
+3 1 4 1
+4 1 8 1
+5 5 6 2
+6 5 7 1
+7 5 8 1
+8 5 12 1
+9 9 10 2
+10 9 11 1
+11 9 12 1
+12 9 13 1
+13 13 14 1
+14 14 15 1
+15 15 16 1
+16 15 17 1
+17 16 21 1
+18 17 18 1
+19 17 19 1
+20 19 20 1
+21 19 21 1
+22 21 22 1
+23 22 23 ar
+24 22 31 ar
+25 23 24 ar
+26 24 25 ar
+27 25 26 ar
+28 25 31 ar
+29 26 27 1
+30 26 28 ar
+31 28 29 ar
+32 29 30 ar
+33 30 31 ar
+@<TRIPOS>SUBSTRUCTURE
+1 ATP 1
