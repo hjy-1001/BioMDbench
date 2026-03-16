@@ -18,11 +18,13 @@ except ImportError:
 
 # Configuration
 BENCHMARK_DIR = "."
-LEVELS = ["L0", "L1", "L2"]
+LEVELS = ["L0", "L1"]
+LEVELS = ["L2", "L3"]
+LEVELS = ["L4", "L5", "L6"]
 RESULT_DIR = "result"
 SCRIPT_PATH = os.path.join("scripts", "benchmark.py")
 MAX_WORKERS = 5  # Adjust based on system capacity and API limits
-TASK_TIMEOUT = 12*60*60  # 12 hours per task
+TASK_TIMEOUT = 24*60*60  # 24 hours per task
 
 # Setup loggingW
 logging.basicConfig(
