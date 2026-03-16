@@ -6,7 +6,7 @@ OPENAI_API_KEY="0275ce4b-0787-481a-a528-89f3aefa3124"
 VISION_MODEL_NAME="ep-20250527140854-shkms"
 
 #server
-SERVER_URL = "https://sidereus-ai.com"  # 修改为您的服务器地址
+SERVER_URL = "https://sidereus-ai.com"  
 DEV_SERVER_URL = "https://dev.sidereus-ai.com"
 
 # 登录凭证

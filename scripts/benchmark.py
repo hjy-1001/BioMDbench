@@ -26,12 +26,12 @@ def run_benchmark(task_dir):
     
     if not os.path.isdir(task_dir):
         logger.error(f"目录不存在: {task_dir}")
-        return False, "Directory not found", "NaN"
+        return False, "Directory not found", "NaN", False, False
 
     prompts_file = os.path.join(task_dir, "prompts.py")
     if not os.path.exists(prompts_file):
         logger.error(f"在目录中未找到 prompts.py: {task_dir}")
-        return False, "prompts.py not found", "NaN"
+        return False, "prompts.py not found", "NaN", False, False
 
     # 3. 加载 prompts.py 并获取提示词
     try:
@@ -44,11 +44,11 @@ def run_benchmark(task_dir):
         
         if agent_prompt is None:
             logger.error(f"prompts.py 中未定义 agent_prompt")
-            return False, "agent_prompt not defined", "NaN"
+            return False, "agent_prompt not defined", "NaN", False, False
             
     except Exception as e:
         logger.error(f"加载 prompts.py 失败: {e}")
-        return False, f"Failed to load prompts: {e}", "NaN"
+        return False, f"Failed to load prompts: {e}", "NaN", False, False
 
     logger.info(f"读取到 Agent 提示词: {agent_prompt[:100]}...")
 
@@ -104,7 +104,7 @@ def run_benchmark(task_dir):
         
         if not agent_response:
             logger.error("❌ 未获取到 Agent 的回复内容")
-            return False, "No agent response", task_id
+            return False, "No agent response", task_id, False, False
 
         logger.info("✅ Agent 任务已完成，回复内容预览: " + agent_response[:100] + "...")
 
@@ -134,7 +134,7 @@ def run_benchmark(task_dir):
                 judge_data = json.loads(judge_raw_output)
         except Exception as e:
             logger.error(f"❌ 解析 Judge Agent 输出失败: {e}")
-            return False, f"Failed to parse Judge output: {e}", task_id
+            return False, f"Failed to parse Judge output: {e}", task_id, False, False
 
         judge_success = judge_data.get('success')
         # 统一处理 True/False (字符串或布尔)
@@ -148,12 +148,12 @@ def run_benchmark(task_dir):
         # (1) Judge Agent 返回的 success 字段必须为 True
         if not judge_success:
             logger.warning("❌ 任务失败: Judge Agent 评估为未成功")
-            return False, agent_response, task_id
+            return False, agent_response, task_id, False, False
 
         # (2) 如果 Agent 服务器返回了文件，则这些文件必须全部能通过 hard_checker 的检查
         checker_all_passed = True
         if generated_files:
-            logger.info("� 开始使用 hard_checker 检查生成的文件...")
+            logger.info("🔧 开始使用 hard_checker 检查生成的文件...")
             for f_path in generated_files:
                 # 过滤掉一些非文件路径的描述性文字（如果有的话）
                 if not f_path or len(f_path) > 255: continue
@@ -170,17 +170,17 @@ def run_benchmark(task_dir):
 
         # 最终判断
         if judge_success and checker_all_passed:
-            logger.info("� 任务基准测试结果: 【成功】")
-            return True, agent_response, task_id
+            logger.info("✅ 任务基准测试结果: 【成功】")
+            return True, agent_response, task_id, judge_success, checker_all_passed
         else:
             logger.info(f"🚩 任务基准测试结果: 【失败】 (Judge: {judge_success}, Checker: {checker_all_passed})")
-            return False, agent_response
+            return False, agent_response, task_id, judge_success, checker_all_passed
 
     except Exception as e:
         logger.error(f"❌ 运行基准测试时出现异常: {e}")
         import traceback
         traceback.print_exc()
-        return False, f"Exception: {str(e)}", task_id
+        return False, f"Exception: {str(e)}", task_id, False, False
 
 
 

@@ -18,9 +18,11 @@ except ImportError:
 
 # Configuration
 BENCHMARK_DIR = "."
+LEVELS = ["L0_test"]
 LEVELS = ["L0", "L1"]
 LEVELS = ["L2", "L3"]
 LEVELS = ["L4", "L5", "L6"]
+LEVELS = ["L0", "L1", "L2", "L3", "L4", "L5", "L6"]
 RESULT_DIR = "result"
 SCRIPT_PATH = os.path.join("scripts", "benchmark.py")
 MAX_WORKERS = 5  # Adjust based on system capacity and API limits
@@ -78,10 +80,14 @@ def run_single_task(task):
     status = "FAILED"
     
     agent_response = ""
+    server_task_id = "NaN"
+    judge_success = False
+    checker_all_passed = False
+    
     try:
         # Run benchmark directly
         # Note: run_benchmark handles its own logging
-        success, agent_response,server_task_id = run_benchmark(task_path)
+        success, agent_response, server_task_id, judge_success, checker_all_passed = run_benchmark(task_path)
         
         if success:
             status = "SUCCESS"
@@ -107,7 +113,9 @@ def run_single_task(task):
         "start_time": datetime.fromtimestamp(start_time).isoformat(),
         "end_time": datetime.fromtimestamp(end_time).isoformat(),
         "duration": duration,
-        "server_task_id": server_task_id
+        "server_task_id": server_task_id,
+        "judge_success": judge_success,
+        "checker_all_passed": checker_all_passed
     }
 
 def main():
@@ -138,7 +146,9 @@ def main():
                     "status": result["status"],
                     "agent_response": result.get("agent_response", ""),
                     "duration": result["duration"],
-                    "server_task_id": result["server_task_id"]
+                    "server_task_id": result["server_task_id"],
+                    "judge_success": result["judge_success"],
+                    "checker_all_passed": result["checker_all_passed"]
                 }
                 
                 if result["success"]:
@@ -158,7 +168,10 @@ def main():
                     "success": False,
                     "status": "ERROR",
                     "agent_response": str(e),
-                    "duration": 0
+                    "duration": 0,
+                    "server_task_id": "NaN",
+                    "judge_success": False,
+                    "checker_all_passed": False
                 }
 
     # Calculate success rate

@@ -1,0 +1,199 @@
+Found 37 failed tasks across 3 files.
+
+=== Infrastructure Error (Biopolymer_modelling Bug) (6 tasks) ===
+  Task: L1-task3-1
+  Server ID: 10566
+  File: benchmark_test_results_20260307_010400.json
+  Detail: The water box modeling was successful, which confirms that the issue is specifically with the membrane module of the `Biopolymer_modelling` tool. Due to this software bug, I cannot fulfill the user's ...
+----------------------------------------
+  Task: L3-task3-4
+  Server ID: 10788
+  File: benchmark_test_results_20260311_204402.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Membrane System Modeling   - **Overall Status**: 🔴 Blocked   - **Current Step**: Failed during the membrane system construction phase.  **Part 2: Exec...
+----------------------------------------
+  Task: L3-task3-3
+  Server ID: 10790
+  File: benchmark_test_results_20260311_204402.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Membrane Protein Modeling and Simulation   - **Overall Status**: 🔴 Blocked   - **Current Step**: Building the membrane protein system.  **Part 2: Exec...
+----------------------------------------
+  Task: L4-task1-2
+  Server ID: 10831
+  File: benchmark_test_results_20260312_132913.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Membrane Protein MD Simulation Setup   - **Overall Status**: 🔴 Blocked   - **Current Step**: Building the membrane-protein system.  **Part 2: Executio...
+----------------------------------------
+  Task: L4-task1-1
+  Server ID: 10834
+  File: benchmark_test_results_20260312_132913.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Protein-Membrane System Modeling   - **Overall Status**: 🔴 Blocked   - **Current Step**: Failed during the membrane system construction phase.  **Part...
+----------------------------------------
+  Task: L5-task3-1
+  Server ID: 10841
+  File: benchmark_test_results_20260312_132913.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: System Modeling   - **Overall Status**: 🔴 Blocked   - **Current Step**: Building the protein-membrane system.  **Part 2: Execution Logic & Error Analy...
+----------------------------------------
+
+
+=== Internal Agent Error (Missing Task ID) (17 tasks) ===
+  Task: L1-task4-8
+  Server ID: N/A
+  File: benchmark_test_results_20260307_010400.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L1-task5-2
+  Server ID: N/A
+  File: benchmark_test_results_20260307_010400.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L1-task5-4
+  Server ID: N/A
+  File: benchmark_test_results_20260307_010400.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L1-task3-2
+  Server ID: N/A
+  File: benchmark_test_results_20260307_010400.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L2-task3-3
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L2-task1-3
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L2-task5-1
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L2-task1-2
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task2-4
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task5-5
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task2-5
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task4-1
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task5-4
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L3-task4-4
+  Server ID: N/A
+  File: benchmark_test_results_20260311_204402.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L4-task3-1
+  Server ID: N/A
+  File: benchmark_test_results_20260312_132913.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L5-task1-2
+  Server ID: N/A
+  File: benchmark_test_results_20260312_132913.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+  Task: L5-task1-1
+  Server ID: N/A
+  File: benchmark_test_results_20260312_132913.json
+  Detail: local variable 'server_task_id' referenced before assignment
+----------------------------------------
+
+
+=== Other Error (12 tasks) ===
+  Task: L3-task3-1
+  Server ID: 10785
+  File: benchmark_test_results_20260311_204402.json
+  Detail: {   "[Executive Summary]": {     "Methods used": "The task was to model a membrane protein from an uploaded PDB file, simulate it, and analyze its internal interactions. However, a software bug in the...
+----------------------------------------
+  Task: L3-task3-5
+  Server ID: 10794
+  File: benchmark_test_results_20260311_204402.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Protein Internal Interaction Analysis   - **Overall Status**: 🟢 Completed   - **Current Step**: All requested tasks completed successfully  **Part 2: ...
+----------------------------------------
+  Task: L3-task3-2
+  Server ID: 10804
+  File: benchmark_test_results_20260311_204402.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Final Report Compilation   - **Overall Status**: 🟢 Complete   - **Current Step**: Compiling the final JSON report with executive summary and key file ...
+----------------------------------------
+  Task: L3-task4-5
+  Server ID: 10803
+  File: benchmark_test_results_20260311_204402.json
+  Detail: {   "execution_summary": "Molecular dynamics simulation of AF-P61626-F1-model_v6.pdb was successfully completed in a 0.15M NaCl aqueous solution. The workflow included 50,000 steps of energy minimizat...
+----------------------------------------
+  Task: L3-task4-2
+  Server ID: 10787
+  File: benchmark_test_results_20260311_204402.json
+  Detail: (SPONGE) <span style="color: green">管理员@Adam</span><span style="color: blue">:~/10787</span>$ python SPONGE工作流模拟工具.py
+----------------------------------------
+  Task: L3-task4-3
+  Server ID: 10799
+  File: benchmark_test_results_20260311_204402.json
+  Detail: (SPONGE) <span style="color: green">管理员@Adam</span><span style="color: blue">:~/10799</span>$ python SPONGE工作流模拟工具.py
+----------------------------------------
+  Task: L5-task3-3
+  Server ID: 10843
+  File: benchmark_test_results_20260312_132913.json
+  Detail: 任务已成功完成。根据您的要求，我们对含有非标准残基MLY的蛋白质1KNA进行了分子动力学模拟和构象分析。  **核心发现**: - 成功执行了包含能量最小化、预平衡和10纳秒生产模拟的完整工作流。 - 自由能面（FES）分析揭示了该蛋白质存在**至少两个主要的低自由能稳定构象态**，它们之间被一个高能量势垒分隔，表明构象转变需要克服显著的能量障碍。  **重要说明**: 由于技术限制，模拟最终在*...
+----------------------------------------
+  Task: L4-task3-2
+  Server ID: 10840
+  File: benchmark_test_results_20260312_132913.json
+  Detail: ```json {   "execution_summary": {     "objective": "Perform iterative MD simulation of protein-ligand complex (1M17 + AQ4) in 0.15M NaCl, analyze pre-equilibration stability, generate production work...
+----------------------------------------
+  Task: L5-task1-3
+  Server ID: 10845
+  File: benchmark_test_results_20260312_132913.json
+  Detail: {   "execution_summary": {     "status": "completed_with_limitations",     "message": "分子动力学模拟流程已执行，但配体相互作用分析未能完成。原始PDB文件1KNA.pdb包含非标准残基MLY（N6-甲基赖氨酸），但在建模过程中被处理为标准氨基酸，导致最终系统中不存在可识别的配体分子。因此，蛋白质-配体相互作用分...
+----------------------------------------
+  Task: L6-task1
+  Server ID: 10848
+  File: benchmark_test_results_20260312_132913.json
+  Detail: I have analyzed your request. You want to model the PDB structure 1QMZ, retain ATP and magnesium ions, and simulate the QM/MM enzymatic reaction at the catalytic center.  However, I must inform you th...
+----------------------------------------
+  Task: L6-task3
+  Server ID: 10849
+  File: benchmark_test_results_20260312_132913.json
+  Detail: {   "Executive Summary": {     "Methods": [       "PDB cleaning using PDB_cleaner to remove non-standard residues and repair structural issues",       "System preparation with Biopolymer_modelling usi...
+----------------------------------------
+  Task: L5-task3-2
+  Server ID: 10847
+  File: benchmark_test_results_20260312_132913.json
+  Detail: {   "execution_summary": {     "status": "partially_completed",     "membrane_simulation": false,     "solvent_simulation": true,     "pre_equilibration_analysis": "incomplete",     "production_simula...
+----------------------------------------
+
+
+=== Tool Error (Analysis Script Failure) (2 tasks) ===
+  Task: L4-task3-3
+  Server ID: 10829
+  File: benchmark_test_results_20260312_132913.json
+  Detail: {   "method": {     "system_preparation": "使用Xponge软件包处理用户上传的3PTB.pdb和3ptb_C_BEN.mol2文件。首先通过PDB_cleaner清洗PDB文件，然后使用ligand_addH为配体mol2文件添加氢原子。最后，利用Biopolymer_ligand_modelling工具构建完整的模拟系统，采用ff14SB力场处理蛋白质...
+----------------------------------------
+  Task: L5-task2-1
+  Server ID: 10846
+  File: benchmark_test_results_20260312_132913.json
+  Detail: **Part 1: Status Dashboard**   📋 **Task Status**: Protein-Ligand Complex Simulation and Analysis for 4EIY   - **Overall Status**: 🟡 Partially Complete    **Part 2: Execution Logic & Error Analysis**  ...
+----------------------------------------
+
+
