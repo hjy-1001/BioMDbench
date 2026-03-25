@@ -41,6 +41,7 @@ protein-ligand complex (file listed in test_files/protein-ligand)
 - task1-5: HydrophobicPocket-ligand (4W52)
 ## L2 task2
 modelling the post-translationally modified protein in a 0.15M NaCl aqueous solution environment.
+*(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ### task2-1~task2-5
 post-translationally modified protein (file listed in test_files/nstd_aa)
 - task2-1: 1E6I
@@ -50,6 +51,7 @@ post-translationally modified protein (file listed in test_files/nstd_aa)
 - task2-5: 9GD6
 ## L2 task3
 modelling the nucleic acid containing modifications in a 0.15M NaCl aqueous solution environment.
+*(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ### task3-1~task3-5
 nucleic acid containing modifications (file listed in test_files/nstd_nct)
 - task3-1: 1R2Y
@@ -80,6 +82,7 @@ protein-ligand complex (file listed in test_files/protein-ligand)
 - task1-5: HydrophobicPocket-ligand (4W52)
 ## L3 task2
 modelling protein with non-standard residues in a solvent environment.
+*(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ### task2-1~task2-5
 post-translationally modified protein (file listed in test_files/nstd_aa)
 - task2-1: 1E6I
@@ -142,10 +145,12 @@ protein (file listed in test_files/protein)
 - task4-3: AF-P04637 (TP53)
 ## L5 task1
 modelling protein containing non-standard residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the interaction between protein and non-standard residue.
+*(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ## L5 task2
 modelling protein-ligand complex residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the protein-ligand binding tightness using custom CV.
 ## L5 task3
 modelling protein containing non-standard residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the protein conformation transition path using custom CV.
+*(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ### task1-1~task5-3
 protein-ligand complex (file listed in test_files/protein-ligand)
 - task5-1: CrypticPocket-ligand (6OIM)

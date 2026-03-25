@@ -25,8 +25,8 @@ LEVELS = ["L4", "L5", "L6"]
 LEVELS = ["L0", "L1", "L2", "L3", "L4", "L5", "L6"]
 RESULT_DIR = "result"
 SCRIPT_PATH = os.path.join("scripts", "benchmark.py")
-MAX_WORKERS = 5  # Adjust based on system capacity and API limits
-TASK_TIMEOUT = 24*60*60  # 24 hours per task
+MAX_WORKERS = 10  # Adjust based on system capacity and API limits
+TASK_TIMEOUT = 7*24*60*60  # 7*24 hours per task
 
 # Setup loggingW
 logging.basicConfig(

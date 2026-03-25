@@ -2,7 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased] - 2026-03-16
+## [Unreleased] - 2026-03-25
+
+### Changed
+- **PDB Files Modification**:
+  - Replaced `HETATM` with `ATOM  ` for non-standard residues (as specified by MODRES or manually for specific cases like SEP in 9GD6 and 5HC in 5DEU) across 10 PDB files (`1E6I`, `1JST`, `1KNA`, `1LM8`, `9GD6`, `1R2Y`, `329D`, `3H8X`, `4PWM`, `5DEU`). This change ensures non-standard residues are correctly parsed as standard atoms during simulation setup. Affected tasks include L2 (task2, task3), L3 (task2), and L5 (task1, task3).
+- **Task Description**:
+  - Updated `task.md` to note the HETATM modifications made to the non-standard residue PDB files.
+
+## [Previous] - 2026-03-16
 
 ### Added
 - Created `analyze_benchmark.py` script to parse benchmark result JSON files and categorize task failures.
