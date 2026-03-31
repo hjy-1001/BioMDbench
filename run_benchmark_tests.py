@@ -23,6 +23,7 @@ LEVELS = ["L0", "L1"]
 LEVELS = ["L2", "L3"]
 LEVELS = ["L4", "L5", "L6"]
 LEVELS = ["L0", "L1", "L2", "L3", "L4", "L5", "L6"]
+LEVELS = ["L5"]
 RESULT_DIR = "result"
 SCRIPT_PATH = os.path.join("scripts", "benchmark.py")
 MAX_WORKERS = 10  # Adjust based on system capacity and API limits
