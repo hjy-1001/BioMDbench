@@ -65,25 +65,40 @@ def run_benchmark(task_dir):
     # 初始化 API 客户端
     client = AdamAPIClient(SERVER_URL)
     
+    task_id = "NaN"
     try:
         # 登录
         logger.info("🔐 登录中...")
         client.login(USERNAME, PASSWORD)
-        
+
         # 同步 JWT 到 hard_checker 的 headers
         if client.jwt_token:
             checker_headers['Authorization'] = f"Bearer {client.jwt_token}"
             logger.info("✅ 已同步 JWT 到 hard_checker")
 
-        # 上传文件
+        # 上传文件（指数退避重试，最多3次）
+        max_retries = 3
         file_ids = []
         for fpath in upload_files:
-            logger.info(f"📁 上传文件中: {fpath}")
-            upload_res = client.upload_file(fpath)
-            if upload_res.get('success'):
-                file_ids.append(upload_res['file']['id'])
-            else:
-                logger.error(f"❌ 文件上传失败: {fpath}")
+            file_id = None
+            for attempt in range(1, max_retries + 1):
+                try:
+                    logger.info(f"📁 上传文件中: {os.path.basename(fpath)} (第{attempt}次)")
+                    upload_res = client.upload_file(fpath)
+                    file_id = upload_res.get('file', {}).get('id')
+                    if file_id:
+                        file_ids.append(file_id)
+                        logger.info(f"✅ 文件上传成功: {os.path.basename(fpath)}, ID: {file_id}")
+                    else:
+                        logger.error(f"❌ 文件上传返回但缺少文件ID: {fpath}, 响应: {upload_res}")
+                    break
+                except Exception as e:
+                    if attempt < max_retries:
+                        wait = 2 ** attempt
+                        logger.warning(f"⚠️ 文件上传失败: {os.path.basename(fpath)}, {wait}s 后重试 ({attempt}/{max_retries}), 错误: {e}")
+                        time.sleep(wait)
+                    else:
+                        logger.error(f"❌ 文件上传最终失败: {os.path.basename(fpath)}, 已重试{max_retries}次, 错误: {e}")
 
         # 4. 将提示词发送给 Agent 服务器
         logger.info("🚀 创建 Agent 任务...")
