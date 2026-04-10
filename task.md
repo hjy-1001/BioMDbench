@@ -147,7 +147,7 @@ protein (file listed in test_files/protein)
 modelling protein containing non-standard residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the interaction between protein and non-standard residue.
 *(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*
 ## L5 task2
-modelling protein-ligand complex residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the protein-ligand binding tightness using custom CV.
+modelling protein-ligand complex in membrane environment (0.15M NaCl), with iterative simulation and analysis of the protein-ligand binding tightness using custom CV.
 ## L5 task3
 modelling protein containing non-standard residues in membrane environment (0.15M NaCl), with iterative simulation and analysis of the protein conformation transition path using custom CV.
 *(Note: For the non-standard residue PDBs used here, the `HETATM` prefixes of the non-standard residues have been modified to `ATOM  ` to facilitate proper parsing during modelling.)*

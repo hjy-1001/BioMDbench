@@ -2,9 +2,8 @@
 TAVILY_API = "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"
 reasoning_model = 'ep-20250221101712-fz88h'
 BASE_URL="https://ark.cn-beijing.volces.com/api/v3/"
-OPENAI_API_KEY="0275ce4b-0787-481a-a528-89f3aefa3124"
-VISION_MODEL_NAME="ep-20250527140854-shkms"
-
+OPENAI_API_KEY="cfa93483-d9e6-461a-b196-aebbeb107a96"
+VISION_MODEL_NAME="ep-20260407095608-2zps8"
 #server
 SERVER_URL = "https://sidereus-ai.com"  
 DEV_SERVER_URL = "https://dev.sidereus-ai.com"
