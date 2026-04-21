@@ -22,5 +22,10 @@ DEFAULT_WORKSPACE_ID = None  # 默认工作空间ID，None表示个人空间
 MAX_WAIT_TIME = 60 * 60 * 1  # 任务完成最大等待时间（秒）
 CHECK_INTERVAL = 5   # 状态检查间隔（秒）
 
+#requesty
+requesty_api = "rqsty-sk-HHPxxRx/SfSnZUGfIoMVfxgh2IOtixJd433PARTRn+kKCHuTZL5DtmhuD5kifx0CnO/Ry0ZIwiTk5sQa3JA5InOqqaoMPCVJvzaD6dm58Ac="
+requesty_base_url = "https://router.requesty.ai/v1"
+Judge_model = "openai/gpt-5.4"
+
 
 

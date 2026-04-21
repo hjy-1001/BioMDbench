@@ -1,0 +1,72 @@
+{
+    "L5-task1-1": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.171344757080078,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task3-2": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.1756908893585205,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task1-3": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.267932176589966,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task3-1": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.523198127746582,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task1-2": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.623510122299194,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task3-3": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 6.8535988330841064,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    },
+    "L5-task2-1": {
+        "success": false,
+        "status": "FAILED",
+        "agent_response": "Exception: 500 Server Error: Internal Server Error for url: https://sidereus-ai.com/api/message",
+        "duration": 7.067173957824707,
+        "server_task_id": "NaN",
+        "judge_success": false,
+        "checker_all_passed": false,
+        "llm_model": "qwen"
+    }
+}

@@ -13,7 +13,7 @@ from hard_checker import check_file_existence, headers as checker_headers
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
-def run_benchmark(task_dir):
+def run_benchmark(task_dir, llm_model="default"):
     """
     运行基准测试主函数
     1. 读取输入目录
@@ -101,8 +101,8 @@ def run_benchmark(task_dir):
                         logger.error(f"❌ 文件上传最终失败: {os.path.basename(fpath)}, 已重试{max_retries}次, 错误: {e}")
 
         # 4. 将提示词发送给 Agent 服务器
-        logger.info("🚀 创建 Agent 任务...")
-        task_res = client.create_agent_task(agent_prompt, file_ids=file_ids)
+        logger.info(f"🚀 创建 Agent 任务 (模型: {llm_model})...")
+        task_res = client.create_agent_task(agent_prompt, file_ids=file_ids, llm_model=llm_model)
         task_id = task_res['taskId']
 
         # 等待任务完成
@@ -201,8 +201,9 @@ def run_benchmark(task_dir):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("用法: python benchmark.py <目录路径>")
+        print("用法: python benchmark.py <目录路径> [llm_model]")
         sys.exit(1)
     
     target_dir = sys.argv[1]
-    run_benchmark(target_dir)
+    llm_model = sys.argv[2] if len(sys.argv) > 2 else "default"
+    run_benchmark(target_dir, llm_model)

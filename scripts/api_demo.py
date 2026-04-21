@@ -147,6 +147,8 @@ class AdamAPIClient:
                 if result.get('success'):
                     file_info = result.get('file', {})
                     print(f"📁 文件上传成功！")
+                    if task_id:
+                        print(f"   关联任务ID: {task_id}")
                     print(f"   文件ID: {file_info.get('id')}")
                     print(f"   文件名: {file_info.get('name')}")
                     print(f"   文件大小: {file_info.get('size')} bytes")
@@ -162,7 +164,8 @@ class AdamAPIClient:
 
     def create_agent_task(self, message: str, toolbox: str = DEFAULT_TOOLBOX, 
                          workspace_id: Optional[int] = DEFAULT_WORKSPACE_ID, 
-                         file_ids: Optional[List[str]] = None) -> Dict[str, Any]:
+                         file_ids: Optional[List[str]] = None,
+                         llm_model: str = "default") -> Dict[str, Any]:
         """
         创建新的 agent 任务
         
@@ -171,6 +174,7 @@ class AdamAPIClient:
             toolbox: 工具箱名称，默认使用 DEFAULT_TOOLBOX
             workspace_id: 工作空间ID，可选
             file_ids: 文件ID列表，可选
+            llm_model: LLM模型名称，默认为 "default"
             
         Returns:
             任务创建响应
@@ -178,7 +182,8 @@ class AdamAPIClient:
         url = f"{self.base_url}/api/message"
         data = {
             "message": message,
-            "toolbox": toolbox
+            "toolbox": toolbox,
+            "llm_model": llm_model
         }
         
         if workspace_id:
@@ -343,6 +348,9 @@ class AdamAPIClient:
         print(f"⏳ 等待任务完成，最大等待时间: {max_wait_time}秒")
         
         start_time = time.time()
+        last_print_time = 0
+        print_interval = 10 * 60  # 每10分钟(600秒)打印一次
+        
         while time.time() - start_time < max_wait_time:
             try:
                 detail = self.get_task_detail(task_id)
@@ -352,7 +360,11 @@ class AdamAPIClient:
                     print(f"✅ 任务已完成！")
                     return detail
                     
-                print(f"🤔 任务仍在执行中...")
+                current_time = time.time()
+                if current_time - last_print_time >= print_interval:
+                    print(f"🤔 任务仍在执行中...")
+                    last_print_time = current_time
+                    
                 time.sleep(check_interval)
                 
             except Exception as e:

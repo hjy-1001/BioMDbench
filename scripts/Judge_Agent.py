@@ -11,15 +11,15 @@ def Judge_Agent(prompt: str) -> str:
     answer: the answer to be judged
     prompt: the prompt passed to the LLM.
     '''
-    from config import BASE_URL, OPENAI_API_KEY, VISION_MODEL_NAME
+    from config import BASE_URL, OPENAI_API_KEY, VISION_MODEL_NAME, requesty_api, requesty_base_url, Judge_model
         
     vision_client = openai.OpenAI(
-            base_url=BASE_URL, 
-            api_key=OPENAI_API_KEY,
+            base_url=requesty_base_url, 
+            api_key=requesty_api,
         )
 
     resp = vision_client.chat.completions.create(
-        model=VISION_MODEL_NAME, 
+        model=Judge_model, 
         messages=[{'role': "system", 
                    "content": [
                        {"type": "text", "text": prompt}
