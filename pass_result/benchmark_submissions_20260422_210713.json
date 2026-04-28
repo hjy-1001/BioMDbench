@@ -1,0 +1,21 @@
+{
+    "pass_test-task1-1": {
+        "success": true,
+        "status": "SUBMITTED",
+        "duration": 1.9235351085662842,
+        "server_task_id": "13680",
+        "submission_time": "2026-04-22T21:07:11.263302",
+        "finish_time": "2026-04-22T21:07:13.186837",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/pass_test/task1-1",
+        "task_name": "task1-1",
+        "level": "pass_test",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2VmYzVmMDNmOWRmNC9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "default",
+        "error_message": ""
+    }
+}

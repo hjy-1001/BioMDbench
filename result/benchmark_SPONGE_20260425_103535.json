@@ -1,0 +1,558 @@
+{
+    "SPONGE__L4-task4-2": {
+        "benchmark_task_id": "SPONGE__L4-task4-2",
+        "base_task_id": "L4-task4-2",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:35.986248",
+        "finish_time": "2026-04-25T10:35:39.450353",
+        "duration": 3.4641048908233643,
+        "server_task_id": "13867",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task4-2",
+        "task_name": "task4-2",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzQzNmI0NWRhZmE2Zi9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 22,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T14:27:47.935678",
+        "last_checked_time": "2026-04-25T14:27:47.935678",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task4-3": {
+        "benchmark_task_id": "SPONGE__L4-task4-3",
+        "base_task_id": "L4-task4-3",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:39.453149",
+        "finish_time": "2026-04-25T10:35:43.222952",
+        "duration": 3.769803047180176,
+        "server_task_id": "13868",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task4-3",
+        "task_name": "task4-3",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzY2YzJjNTUzZTE3My9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 10,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T14:27:47.935678",
+        "last_checked_time": "2026-04-25T14:27:47.935678",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task2-1": {
+        "benchmark_task_id": "SPONGE__L4-task2-1",
+        "base_task_id": "L4-task2-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:43.226197",
+        "finish_time": "2026-04-25T10:35:46.568157",
+        "duration": 3.3419599533081055,
+        "server_task_id": "13869",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task2-1",
+        "task_name": "task2-1",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2UxYjZiNWNmN2I1MS80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZiZjU3MWFiNTNjMy80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "error_message": "",
+        "message_count": 5,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T10:39:12.310007",
+        "last_checked_time": "2026-04-25T10:39:12.310007",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task3-4": {
+        "benchmark_task_id": "SPONGE__L4-task3-4",
+        "base_task_id": "L4-task3-4",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:46.572238",
+        "finish_time": "2026-04-25T10:35:50.265886",
+        "duration": 3.693648099899292,
+        "server_task_id": "13870",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task3-4",
+        "task_name": "task3-4",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzVlN2U5MzVlN2JhZC80VzUyLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM2OTI4ZGZhZDk5Mi80dzUyX0JfQk5aLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4W52.pdb",
+            "4w52_B_BNZ.mol2"
+        ],
+        "error_message": "",
+        "message_count": 14,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T13:12:56.885606",
+        "last_checked_time": "2026-04-25T13:12:56.885606",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task3-3": {
+        "benchmark_task_id": "SPONGE__L4-task3-3",
+        "base_task_id": "L4-task3-3",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:50.270772",
+        "finish_time": "2026-04-25T10:35:54.079280",
+        "duration": 3.8085081577301025,
+        "server_task_id": "13871",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task3-3",
+        "task_name": "task3-3",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2U1YjZiNzc4M2RmZi8zUFRCLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZiNDZlNDNkN2YyYy8zcHRiX0NfQkVOLm1vbDI="
+        ],
+        "uploaded_files": [
+            "3PTB.pdb",
+            "3ptb_C_BEN.mol2"
+        ],
+        "error_message": "",
+        "message_count": 14,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T12:02:56.271769",
+        "last_checked_time": "2026-04-25T12:02:56.271769",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task3-2": {
+        "benchmark_task_id": "SPONGE__L4-task3-2",
+        "base_task_id": "L4-task3-2",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:54.083136",
+        "finish_time": "2026-04-25T10:35:57.646610",
+        "duration": 3.56347393989563,
+        "server_task_id": "13872",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task3-2",
+        "task_name": "task3-2",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM5MjMyZDc2ZDkxYy8xTTE3LnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2JlNjNiOTlhOTM2Yi8xbTE3X0JfQVE0Lm1vbDI="
+        ],
+        "uploaded_files": [
+            "1M17.pdb",
+            "1m17_B_AQ4.mol2"
+        ],
+        "error_message": "",
+        "message_count": 16,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T15:47:18.527340",
+        "last_checked_time": "2026-04-25T15:47:18.527340",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task1-1": {
+        "benchmark_task_id": "SPONGE__L4-task1-1",
+        "base_task_id": "L4-task1-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:57.649301",
+        "finish_time": "2026-04-25T10:35:59.338899",
+        "duration": 1.6895978450775146,
+        "server_task_id": "13873",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task1-1",
+        "task_name": "task1-1",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2M3YTU1MGJmODk0MS9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 6,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T12:56:53.275093",
+        "last_checked_time": "2026-04-25T12:56:53.275093",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task4-1": {
+        "benchmark_task_id": "SPONGE__L4-task4-1",
+        "base_task_id": "L4-task4-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:35:59.342222",
+        "finish_time": "2026-04-25T10:36:02.336496",
+        "duration": 2.994274139404297,
+        "server_task_id": "13874",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task4-1",
+        "task_name": "task4-1",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzVhNWI4NjkwYjM1Yi9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 16,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T13:45:41.876582",
+        "last_checked_time": "2026-04-25T13:45:41.876582",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task3-1": {
+        "benchmark_task_id": "SPONGE__L4-task3-1",
+        "base_task_id": "L4-task3-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:36:02.337549",
+        "finish_time": "2026-04-25T10:36:05.453599",
+        "duration": 3.1160500049591064,
+        "server_task_id": "13875",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task3-1",
+        "task_name": "task3-1",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2E1YzM0YTk0ZDQ3ZS82b2ltX0RfTU9WLm1vbDI=",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM5ZmVkNzM2ZjM3MS82T0lNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "6oim_D_MOV.mol2",
+            "6OIM.pdb"
+        ],
+        "error_message": "",
+        "message_count": 15,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T14:59:20.514753",
+        "last_checked_time": "2026-04-25T14:59:20.514753",
+        "monitor_error": ""
+    },
+    "SPONGE__L4-task1-2": {
+        "benchmark_task_id": "SPONGE__L4-task1-2",
+        "base_task_id": "L4-task1-2",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:36:05.458564",
+        "finish_time": "2026-04-25T10:36:08.601273",
+        "duration": 3.1427090167999268,
+        "server_task_id": "13876",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L4/task1-2",
+        "task_name": "task1-2",
+        "level": "L4",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZhOTNiY2NiZGJkZS9BRi1QMTYzODktMi1GMS1tb2RlbF92Ni5wZGI="
+        ],
+        "uploaded_files": [
+            "AF-P16389-2-F1-model_v6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 2,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T10:39:12.310007",
+        "last_checked_time": "2026-04-25T10:39:12.310007",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task2-1": {
+        "benchmark_task_id": "SPONGE__L5-task2-1",
+        "base_task_id": "L5-task2-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:36:08.605142",
+        "finish_time": "2026-04-25T10:36:10.648519",
+        "duration": 2.0433766841888428,
+        "server_task_id": "13877",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task2-1",
+        "task_name": "task2-1",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzg1NTllNmNlZWJlNS80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzAwODJmZGNjNzFjNy80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "error_message": "",
+        "message_count": 17,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T17:02:40.111985",
+        "last_checked_time": "2026-04-25T17:02:40.111985",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task3-3": {
+        "benchmark_task_id": "SPONGE__L5-task3-3",
+        "base_task_id": "L5-task3-3",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:36:10.652515",
+        "finish_time": "2026-04-25T10:36:12.308076",
+        "duration": 1.6555609703063965,
+        "server_task_id": "13878",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task3-3",
+        "task_name": "task3-3",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzYyMmIyZjIyYmU5My8xS05BLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1KNA.pdb"
+        ],
+        "error_message": "",
+        "message_count": 23,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T17:49:21.518121",
+        "last_checked_time": "2026-04-25T17:49:21.518121",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task3-2": {
+        "benchmark_task_id": "SPONGE__L5-task3-2",
+        "base_task_id": "L5-task3-2",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:39:17.411253",
+        "finish_time": "2026-04-25T10:39:20.581180",
+        "duration": 3.169926881790161,
+        "server_task_id": "13879",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task3-2",
+        "task_name": "task3-2",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2U1YjAzY2ViZGI2NC8xSlNULnBkYg=="
+        ],
+        "uploaded_files": [
+            "1JST.pdb"
+        ],
+        "error_message": "",
+        "message_count": 4,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T10:42:22.395015",
+        "last_checked_time": "2026-04-25T10:42:22.395015",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task1-1": {
+        "benchmark_task_id": "SPONGE__L5-task1-1",
+        "base_task_id": "L5-task1-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:39:20.584662",
+        "finish_time": "2026-04-25T10:39:22.385720",
+        "duration": 1.801058053970337,
+        "server_task_id": "13880",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task1-1",
+        "task_name": "task1-1",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2VmZTI1MzMwYzc4Yy85R0Q2LnBkYg=="
+        ],
+        "uploaded_files": [
+            "9GD6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 23,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T11:38:04.982790",
+        "last_checked_time": "2026-04-25T11:38:04.982790",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task1-3": {
+        "benchmark_task_id": "SPONGE__L5-task1-3",
+        "base_task_id": "L5-task1-3",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T10:42:28.559819",
+        "finish_time": "2026-04-25T10:42:31.417247",
+        "duration": 2.8574280738830566,
+        "server_task_id": "13882",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task1-3",
+        "task_name": "task1-3",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzUxNzhhMjA5NTM2Yi8xS05BLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1KNA.pdb"
+        ],
+        "error_message": "",
+        "message_count": 10,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T13:55:35.430700",
+        "last_checked_time": "2026-04-25T13:55:35.430700",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task3-1": {
+        "benchmark_task_id": "SPONGE__L5-task3-1",
+        "base_task_id": "L5-task3-1",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T11:38:10.023751",
+        "finish_time": "2026-04-25T11:38:13.197656",
+        "duration": 3.17390513420105,
+        "server_task_id": "13883",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task3-1",
+        "task_name": "task3-1",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzViOGI1MjM2N2YyMC85R0Q2LnBkYg=="
+        ],
+        "uploaded_files": [
+            "9GD6.pdb"
+        ],
+        "error_message": "",
+        "message_count": 5,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T11:41:13.211236",
+        "last_checked_time": "2026-04-25T11:41:13.211236",
+        "monitor_error": ""
+    },
+    "SPONGE__L5-task1-2": {
+        "benchmark_task_id": "SPONGE__L5-task1-2",
+        "base_task_id": "L5-task1-2",
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "submission_time": "2026-04-25T11:41:18.325648",
+        "finish_time": "2026-04-25T11:41:21.135557",
+        "duration": 2.8099093437194824,
+        "server_task_id": "13884",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L5/task1-2",
+        "task_name": "task1-2",
+        "level": "L5",
+        "toolbox": "SPONGE",
+        "llm_model": "qwen",
+        "levels_scope": [
+            "L4",
+            "L5"
+        ],
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzhjNjVlOTY3MmI5My8xSlNULnBkYg=="
+        ],
+        "uploaded_files": [
+            "1JST.pdb"
+        ],
+        "error_message": "",
+        "message_count": 18,
+        "server_is_thinking": false,
+        "server_completed": true,
+        "server_completed_time": "2026-04-25T12:31:24.348314",
+        "last_checked_time": "2026-04-25T12:31:24.348314",
+        "monitor_error": ""
+    }
+}
