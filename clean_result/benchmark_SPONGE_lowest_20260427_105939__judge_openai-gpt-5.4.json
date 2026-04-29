@@ -18,10 +18,17 @@
         "status": "FAILED",
         "agent_response": "Tool execution failed, please try again later",
         "judge_success": false,
-        "checker_all_passed": true,
-        "generated_files": [],
-        "checker_results": [],
-        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": []\n}",
+        "checker_all_passed": false,
+        "generated_files": [
+            "[]"
+        ],
+        "checker_results": [
+            {
+                "file": "[]",
+                "passed": false
+            }
+        ],
+        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": \"[]\"\n}",
         "judge_reason": ""
     },
     "SPONGE_lowest__L4-task4-3": {
@@ -193,17 +200,10 @@
         "status": "FAILED",
         "agent_response": "Tool execution failed, please try again later",
         "judge_success": false,
-        "checker_all_passed": false,
-        "generated_files": [
-            "[]"
-        ],
-        "checker_results": [
-            {
-                "file": "[]",
-                "passed": false
-            }
-        ],
-        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": \"[]\"\n}",
+        "checker_all_passed": true,
+        "generated_files": [],
+        "checker_results": [],
+        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": []\n}",
         "judge_reason": ""
     },
     "SPONGE_lowest__L4-task3-1": {

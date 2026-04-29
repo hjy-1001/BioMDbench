@@ -1,0 +1,28 @@
+[
+    {
+        "source_result_json": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/result/benchmark_submissions_from_SPONGE_low_20260425_103535.json",
+        "output_json": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/clean_result/benchmark_submissions_from_SPONGE_low_20260425_103535__judge_qwen3-max.json",
+        "judge_agent_label": "qwen3-max",
+        "judge_model": "qwen3-max",
+        "total": 76,
+        "success": 20,
+        "failed": 55,
+        "pending": 0,
+        "error": 1,
+        "success_rate_total": 26.32,
+        "success_rate_completed_only": 26.67
+    },
+    {
+        "source_result_json": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/result/benchmark_submissions_from_SPONGE_low_20260425_103535.json",
+        "output_json": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/clean_result/benchmark_submissions_from_SPONGE_low_20260425_103535__judge_openai-gpt-5.4.json",
+        "judge_agent_label": "openai-gpt-5.4",
+        "judge_model": "openai/gpt-5.4",
+        "total": 76,
+        "success": 17,
+        "failed": 57,
+        "pending": 0,
+        "error": 2,
+        "success_rate_total": 22.37,
+        "success_rate_completed_only": 22.97
+    }
+]

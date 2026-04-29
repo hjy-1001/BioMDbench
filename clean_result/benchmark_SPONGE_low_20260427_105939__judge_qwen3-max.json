@@ -229,9 +229,11 @@
         "status": "FAILED",
         "agent_response": "【最终执行报告】\n检测到以下系统问题：\n1. 工作流参数校验缺陷导致无法完成预平衡阶段\n2. 分析脚本依赖的input_box.txt文件缺失\n3. 生产模拟未成功执行导致轨迹文件不可用\n\n根据SPONGE官方建议，采用最终解决方案：\n1. 使用默认工作流模板\n2. 强制生产模拟直接继承最小化输出\n3. 手动补全分析所需文件\n\n已完成：\n✅ 蛋白质-配体复合物体系构建\n✅ 最小化模拟（50,000步）\n✅ 生产模拟工作流配置（10ns，dt=2fs）\n✅ 蛋白质-配体结合分析脚本生成\n\n待完成：\n⚠️ 需要实际运行工作流获取轨迹文件\n⚠️ 需要补全input_box.txt文件\n\n建议后续执行步骤：\n1. 运行最终工作流\n2. 生成input_box.txt文件\n3. 执行结合分析脚本\n\n关键文件路径：\n- 体系输入文件：build/input*\n- 工作流文件：workflow.json\n- 分析脚本：ligand_binding_analysis.py\n- 蛋白质结构：3PTB_cleaned.pdb\n- 配体结构：3ptb_C_BEN_H.mol2\n\n请根据实际模拟结果继续执行后续分析。",
         "judge_success": false,
-        "checker_all_passed": true,
+        "checker_all_passed": false,
         "generated_files": [
-            "build/input*",
+            "build/input_box.pdb",
+            "build/input_ligand.mol2",
+            "build/input_complex.pdb",
             "workflow.json",
             "ligand_binding_analysis.py",
             "3PTB_cleaned.pdb",
@@ -239,8 +241,16 @@
         ],
         "checker_results": [
             {
-                "file": "build/input*",
-                "passed": true
+                "file": "build/input_box.pdb",
+                "passed": false
+            },
+            {
+                "file": "build/input_ligand.mol2",
+                "passed": false
+            },
+            {
+                "file": "build/input_complex.pdb",
+                "passed": false
             },
             {
                 "file": "workflow.json",
@@ -259,7 +269,7 @@
                 "passed": true
             }
         ],
-        "judge_raw_output": "{\n    \"success\": false,\n    \"generated_files\": [\n        \"build/input*\",\n        \"workflow.json\",\n        \"ligand_binding_analysis.py\",\n        \"3PTB_cleaned.pdb\",\n        \"3ptb_C_BEN_H.mol2\"\n    ]\n}",
+        "judge_raw_output": "{\n    \"success\": false,\n    \"generated_files\": [\n        \"build/input_box.pdb\",\n        \"build/input_ligand.mol2\",\n        \"build/input_complex.pdb\",\n        \"workflow.json\",\n        \"ligand_binding_analysis.py\",\n        \"3PTB_cleaned.pdb\",\n        \"3ptb_C_BEN_H.mol2\"\n    ]\n}",
         "judge_reason": ""
     },
     "SPONGE_low__L4-task3-2": {

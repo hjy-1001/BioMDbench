@@ -1,0 +1,1486 @@
+{
+    "L0-task1-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.768049955368042,
+        "server_task_id": "13963",
+        "submission_time": "2026-04-25T13:42:31.104645",
+        "finish_time": "2026-04-25T13:42:32.872695",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L0/task1-1",
+        "task_name": "task1-1",
+        "level": "L0",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2FhZWUxOGYwNDU5Zi9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L0-task1-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.0927681922912598,
+        "server_task_id": "13964",
+        "submission_time": "2026-04-25T13:42:32.877101",
+        "finish_time": "2026-04-25T13:42:34.969869",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L0/task1-3",
+        "task_name": "task1-3",
+        "level": "L0",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzEzNDI3MWMxZDZmNC9BRi1QMTYzODktMi1GMS1tb2RlbF92Ni5wZGI="
+        ],
+        "uploaded_files": [
+            "AF-P16389-2-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L0-task1-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.4697296619415283,
+        "server_task_id": "13965",
+        "submission_time": "2026-04-25T13:42:34.979440",
+        "finish_time": "2026-04-25T13:42:38.449170",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L0/task1-4",
+        "task_name": "task1-4",
+        "level": "L0",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzkxMzFjN2U0MjNlOC9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L0-task1-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.3994553089141846,
+        "server_task_id": "13966",
+        "submission_time": "2026-04-25T13:42:38.455654",
+        "finish_time": "2026-04-25T13:42:41.855109",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L0/task1-5",
+        "task_name": "task1-5",
+        "level": "L0",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2EwN2FiYzJlNDBiMS9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L0-task1-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.5208022594451904,
+        "server_task_id": "13967",
+        "submission_time": "2026-04-25T13:45:46.748618",
+        "finish_time": "2026-04-25T13:45:50.269420",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L0/task1-2",
+        "task_name": "task1-2",
+        "level": "L0",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2RhNjk3NjEwZmU3OS9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.6836488246917725,
+        "server_task_id": "13968",
+        "submission_time": "2026-04-25T13:45:50.278068",
+        "finish_time": "2026-04-25T13:45:51.961717",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-2",
+        "task_name": "task4-2",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzdhMGE4ODhhZTAxMS8xRU1ILnBkYg=="
+        ],
+        "uploaded_files": [
+            "1EMH.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.7080888748168945,
+        "server_task_id": "13969",
+        "submission_time": "2026-04-25T13:45:51.969860",
+        "finish_time": "2026-04-25T13:45:53.677949",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-5",
+        "task_name": "task4-5",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2ZlMzBkOGRhN2U3My8xWkFBLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1ZAA.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 6.39539909362793,
+        "server_task_id": "13970",
+        "submission_time": "2026-04-25T13:45:53.680943",
+        "finish_time": "2026-04-25T13:46:00.076342",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-4",
+        "task_name": "task4-4",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM4ZDVhMjdhNzNjYi8xTksyLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1NK2.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.550985097885132,
+        "server_task_id": "13971",
+        "submission_time": "2026-04-25T13:46:00.081197",
+        "finish_time": "2026-04-25T13:46:03.632182",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-3",
+        "task_name": "task4-3",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzUwYTc0OWRlNjA3Mi8xRVJJLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1ERI.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task6": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.794420003890991,
+        "server_task_id": "13972",
+        "submission_time": "2026-04-25T13:49:10.231116",
+        "finish_time": "2026-04-25T13:49:14.025536",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task6",
+        "task_name": "task6",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2EwNDk5YWJiZWI2Ny9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task2-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.264683723449707,
+        "server_task_id": "13973",
+        "submission_time": "2026-04-25T13:52:19.929968",
+        "finish_time": "2026-04-25T13:52:23.194652",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task2-1",
+        "task_name": "task2-1",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2IzODEzMzM3NDlkNC9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task5-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.521732807159424,
+        "server_task_id": "13974",
+        "submission_time": "2026-04-25T13:52:23.213112",
+        "finish_time": "2026-04-25T13:52:26.734845",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task5-1",
+        "task_name": "task5-1",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2E5ZjMyOTQ2MWEyNy82b2ltX0RfTU9WLm1vbDI=",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzRhYjJhODNmYTcxMS82T0lNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "6oim_D_MOV.mol2",
+            "6OIM.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task3-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.6669602394104004,
+        "server_task_id": "13975",
+        "submission_time": "2026-04-25T13:52:26.743327",
+        "finish_time": "2026-04-25T13:52:28.410287",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task3-2",
+        "task_name": "task3-2",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzc5ZWQ4OTEzZGQ5MS9BRi1QMTYzODktMi1GMS1tb2RlbF92Ni5wZGI="
+        ],
+        "uploaded_files": [
+            "AF-P16389-2-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task1-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.461075782775879,
+        "server_task_id": "13976",
+        "submission_time": "2026-04-25T13:52:28.414699",
+        "finish_time": "2026-04-25T13:52:31.875775",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task1-1",
+        "task_name": "task1-1",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2JjYzQ4NDY0NzRlYy9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task2-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.5338940620422363,
+        "server_task_id": "13977",
+        "submission_time": "2026-04-25T13:52:31.884620",
+        "finish_time": "2026-04-25T13:52:35.418514",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task2-3",
+        "task_name": "task2-3",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2E0OGJhYzY4ZDgzNy9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-8": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.7500028610229492,
+        "server_task_id": "13978",
+        "submission_time": "2026-04-25T13:55:41.228152",
+        "finish_time": "2026-04-25T13:55:42.978155",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-8",
+        "task_name": "task4-8",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzc4N2NmNmU0MDQ3YS8xREkyLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1DI2.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-6": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1469497680664062,
+        "server_task_id": "13979",
+        "submission_time": "2026-04-25T13:55:42.985890",
+        "finish_time": "2026-04-25T13:55:46.132840",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-6",
+        "task_name": "task4-6",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzk1MWQzZjI4YjIxZi8xQVEzLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1AQ3.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.2562031745910645,
+        "server_task_id": "13980",
+        "submission_time": "2026-04-25T13:58:51.750604",
+        "finish_time": "2026-04-25T13:58:55.006807",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-1",
+        "task_name": "task4-1",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZkNWJkMDlhMWE3ZS8xQlBYLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1BPX.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-10": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.7203638553619385,
+        "server_task_id": "13981",
+        "submission_time": "2026-04-25T13:58:55.024255",
+        "finish_time": "2026-04-25T13:58:56.744619",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-10",
+        "task_name": "task4-10",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzQwMjY2NjM0ZjlmZC8xVVJOLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1URN.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task2-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.4974961280822754,
+        "server_task_id": "13982",
+        "submission_time": "2026-04-25T13:58:56.757751",
+        "finish_time": "2026-04-25T13:59:00.255247",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task2-2",
+        "task_name": "task2-2",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2IzZGE1ZDRkYTYzNC9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-7": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.416193723678589,
+        "server_task_id": "13983",
+        "submission_time": "2026-04-25T13:59:00.267001",
+        "finish_time": "2026-04-25T13:59:03.683195",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-7",
+        "task_name": "task4-7",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZhY2RjNGFiMjhmOC8xQjdGLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1B7F.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task4-9": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1815197467803955,
+        "server_task_id": "13984",
+        "submission_time": "2026-04-25T14:02:09.259044",
+        "finish_time": "2026-04-25T14:02:12.440564",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task4-9",
+        "task_name": "task4-9",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzMxOGRhMGM1NzcyNS8xRVhZLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1EXY.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task5-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.879685878753662,
+        "server_task_id": "13985",
+        "submission_time": "2026-04-25T14:02:12.450658",
+        "finish_time": "2026-04-25T14:02:14.330344",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task5-5",
+        "task_name": "task5-5",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzkzNDc3YjAxZmViMi80VzUyLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzc3YjBkNzI5OTNlMC80dzUyX0JfQk5aLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4W52.pdb",
+            "4w52_B_BNZ.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task5-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.9471051692962646,
+        "server_task_id": "13986",
+        "submission_time": "2026-04-25T14:02:14.337059",
+        "finish_time": "2026-04-25T14:02:17.284164",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task5-2",
+        "task_name": "task5-2",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2U2N2YwZjEwNjU3NS8xTTE3LnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2QwYjQ3YjdlOTM0MC8xbTE3X0JfQVE0Lm1vbDI="
+        ],
+        "uploaded_files": [
+            "1M17.pdb",
+            "1m17_B_AQ4.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task1-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.656270980834961,
+        "server_task_id": "13987",
+        "submission_time": "2026-04-25T14:05:23.109471",
+        "finish_time": "2026-04-25T14:05:24.765742",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task1-3",
+        "task_name": "task1-3",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzVjN2U2NzMyY2MzZC9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task5-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.6639046669006348,
+        "server_task_id": "13988",
+        "submission_time": "2026-04-25T14:05:24.776496",
+        "finish_time": "2026-04-25T14:05:28.440401",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task5-3",
+        "task_name": "task5-3",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2E3NDBkZTdlYTAxMS8zUFRCLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzYwMzdkMmFjN2U2MC8zcHRiX0NfQkVOLm1vbDI="
+        ],
+        "uploaded_files": [
+            "3PTB.pdb",
+            "3ptb_C_BEN.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task5-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.7155251502990723,
+        "server_task_id": "13989",
+        "submission_time": "2026-04-25T14:05:28.447242",
+        "finish_time": "2026-04-25T14:05:32.162767",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task5-4",
+        "task_name": "task5-4",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzFiYTUxYWQxZTRmZC80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzRlYTRmZTFlMDQ1MC80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task3-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 964.8689520359039,
+        "server_task_id": "13990",
+        "submission_time": "2026-04-25T14:08:37.789568",
+        "finish_time": "2026-04-25T14:24:42.658520",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task3-1",
+        "task_name": "task3-1",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzc1NTE5MmViM2E4ZS9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L1-task1-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.776724100112915,
+        "server_task_id": "13991",
+        "submission_time": "2026-04-25T14:24:42.663359",
+        "finish_time": "2026-04-25T14:24:44.440083",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L1/task1-2",
+        "task_name": "task1-2",
+        "level": "L1",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2VmMTMxODQwOGMyNy9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task4-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.4603257179260254,
+        "server_task_id": "13992",
+        "submission_time": "2026-04-25T14:24:44.454618",
+        "finish_time": "2026-04-25T14:24:47.914944",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task4-2",
+        "task_name": "task4-2",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzZmM2Y0M2UyMDk2NC9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task4-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.249464988708496,
+        "server_task_id": "13993",
+        "submission_time": "2026-04-25T14:27:52.928714",
+        "finish_time": "2026-04-25T14:27:56.178179",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task4-3",
+        "task_name": "task4-3",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzdiMjYwYjFjMmRlNy9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task2-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.4206910133361816,
+        "server_task_id": "13994",
+        "submission_time": "2026-04-25T14:27:56.190506",
+        "finish_time": "2026-04-25T14:27:59.611197",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task2-1",
+        "task_name": "task2-1",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzBkYjYyYjcxMTQ0OC8xRTZJLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1E6I.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task3-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.175985813140869,
+        "server_task_id": "13995",
+        "submission_time": "2026-04-25T14:27:59.615874",
+        "finish_time": "2026-04-25T14:28:02.791860",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task3-4",
+        "task_name": "task3-4",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzcxY2ZkOWU2NTBjMS80UFdNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "4PWM.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task3-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.6956110000610352,
+        "server_task_id": "13996",
+        "submission_time": "2026-04-25T14:28:02.802861",
+        "finish_time": "2026-04-25T14:28:04.498472",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task3-3",
+        "task_name": "task3-3",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzMxYTgzMzkzZTY5ZC8zSDhYLnBkYg=="
+        ],
+        "uploaded_files": [
+            "3H8X.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task5-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.3901712894439697,
+        "server_task_id": "13997",
+        "submission_time": "2026-04-25T14:31:09.989875",
+        "finish_time": "2026-04-25T14:31:13.380046",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task5-1",
+        "task_name": "task5-1",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2IxYTRjZTI3MTk0Mi8xQlBYLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1BPX.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task3-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1322669982910156,
+        "server_task_id": "13998",
+        "submission_time": "2026-04-25T14:34:18.388019",
+        "finish_time": "2026-04-25T14:34:21.520286",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task3-2",
+        "task_name": "task3-2",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzNiZDA4ZjI5YWQwZi8zMjlELnBkYg=="
+        ],
+        "uploaded_files": [
+            "329D.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task3-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.5368309020996094,
+        "server_task_id": "13999",
+        "submission_time": "2026-04-25T14:40:31.489828",
+        "finish_time": "2026-04-25T14:40:35.026659",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task3-5",
+        "task_name": "task3-5",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzBlYjJlODZjM2UxZC81REVVLnBkYg=="
+        ],
+        "uploaded_files": [
+            "5DEU.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task1-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.6536810398101807,
+        "server_task_id": "14000",
+        "submission_time": "2026-04-25T14:43:39.992188",
+        "finish_time": "2026-04-25T14:43:43.645869",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task1-1",
+        "task_name": "task1-1",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzVkMjlkZGVhMjcxMC82b2ltX0RfTU9WLm1vbDI=",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2MxMDg4Nzk4N2JhYi82T0lNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "6oim_D_MOV.mol2",
+            "6OIM.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task2-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.938227891921997,
+        "server_task_id": "14001",
+        "submission_time": "2026-04-25T14:46:50.572125",
+        "finish_time": "2026-04-25T14:46:53.510353",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task2-3",
+        "task_name": "task2-3",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzVmYmUxMGVlNTdjYi8xS05BLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1KNA.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task2-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1604509353637695,
+        "server_task_id": "14002",
+        "submission_time": "2026-04-25T14:46:53.521634",
+        "finish_time": "2026-04-25T14:46:56.682085",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task2-4",
+        "task_name": "task2-4",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzhlZDUwMGYwOTk2Zi8xTE04LnBkYg=="
+        ],
+        "uploaded_files": [
+            "1LM8.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task4-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.7275938987731934,
+        "server_task_id": "14003",
+        "submission_time": "2026-04-25T14:50:02.632353",
+        "finish_time": "2026-04-25T14:50:04.359947",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task4-1",
+        "task_name": "task4-1",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2UyZmY3MTZiMmQxMi9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task2-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.3156657218933105,
+        "server_task_id": "14004",
+        "submission_time": "2026-04-25T14:53:10.036287",
+        "finish_time": "2026-04-25T14:53:13.351953",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task2-5",
+        "task_name": "task2-5",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzAyNWI5MDVjM2NjOC85R0Q2LnBkYg=="
+        ],
+        "uploaded_files": [
+            "9GD6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task2-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.6964647769927979,
+        "server_task_id": "14005",
+        "submission_time": "2026-04-25T14:53:13.363642",
+        "finish_time": "2026-04-25T14:53:15.060107",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task2-2",
+        "task_name": "task2-2",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzUyYjgxMWM5Zjc4OC8xSlNULnBkYg=="
+        ],
+        "uploaded_files": [
+            "1JST.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task5-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.096101999282837,
+        "server_task_id": "14006",
+        "submission_time": "2026-04-25T14:59:26.075504",
+        "finish_time": "2026-04-25T14:59:29.171606",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task5-2",
+        "task_name": "task5-2",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM5ZWRhY2RiMGVmNS8xRU1ILnBkYg=="
+        ],
+        "uploaded_files": [
+            "1EMH.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task1-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.9167098999023438,
+        "server_task_id": "14007",
+        "submission_time": "2026-04-25T14:59:29.185679",
+        "finish_time": "2026-04-25T14:59:32.102389",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task1-3",
+        "task_name": "task1-3",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzQyNDU5YTNmNWE1MC8zUFRCLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzUzYTFiZGY0MmQxNS8zcHRiX0NfQkVOLm1vbDI="
+        ],
+        "uploaded_files": [
+            "3PTB.pdb",
+            "3ptb_C_BEN.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task1-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.35391902923584,
+        "server_task_id": "14008",
+        "submission_time": "2026-04-25T14:59:32.115518",
+        "finish_time": "2026-04-25T14:59:35.469437",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task1-4",
+        "task_name": "task1-4",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzYwYmViZmE2MjA2NC80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzYyYWJiZjZmMTk4ZC80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task5-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.8085319995880127,
+        "server_task_id": "14009",
+        "submission_time": "2026-04-25T15:02:40.594329",
+        "finish_time": "2026-04-25T15:02:42.402861",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task5-3",
+        "task_name": "task5-3",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzgwYzQwNWEzNTgyYy8xQVEzLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1AQ3.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task5-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1108529567718506,
+        "server_task_id": "14010",
+        "submission_time": "2026-04-25T15:08:54.683871",
+        "finish_time": "2026-04-25T15:08:57.794724",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task5-4",
+        "task_name": "task5-4",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzc2NDY1Yzg0YmViMC8xQjdGLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1B7F.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task3-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1935.0671589374542,
+        "server_task_id": "14011",
+        "submission_time": "2026-04-25T15:12:03.433564",
+        "finish_time": "2026-04-25T15:44:18.500723",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task3-1",
+        "task_name": "task3-1",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2ZiYmJhMTRiYTg0Yy8xUjJZLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1R2Y.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task1-5": {
+        "success": true,
+        "status": "RUNNING",
+        "duration": 966.1751899719238,
+        "server_task_id": "14013",
+        "submission_time": "2026-04-25T15:47:25.719805",
+        "finish_time": "2026-04-25T16:03:31.894995",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task1-5",
+        "task_name": "task1-5",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2RhOWVmZjUwNjc4My80VzUyLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzBjYzZhZjI4ZWY4Ni80dzUyX0JfQk5aLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4W52.pdb",
+            "4w52_B_BNZ.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L2-task1-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.607942819595337,
+        "server_task_id": "14014",
+        "submission_time": "2026-04-25T16:03:31.913005",
+        "finish_time": "2026-04-25T16:03:35.520948",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L2/task1-2",
+        "task_name": "task1-2",
+        "level": "L2",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzkyMjM2YzliNjA0Mi8xTTE3LnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzUxYmJjOTI3Zjg0Yi8xbTE3X0JfQVE0Lm1vbDI="
+        ],
+        "uploaded_files": [
+            "1M17.pdb",
+            "1m17_B_AQ4.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task4-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.7377231121063232,
+        "server_task_id": "14015",
+        "submission_time": "2026-04-25T16:03:35.532701",
+        "finish_time": "2026-04-25T16:03:37.270424",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task4-2",
+        "task_name": "task4-2",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2FlMWI5N2ViOTRlMS9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task4-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.439972162246704,
+        "server_task_id": "14016",
+        "submission_time": "2026-04-25T16:06:43.013950",
+        "finish_time": "2026-04-25T16:06:46.453922",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task4-5",
+        "task_name": "task4-5",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzMzZmM4Mzc2YTJmMy9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task4-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.5147571563720703,
+        "server_task_id": "14017",
+        "submission_time": "2026-04-25T16:06:46.467689",
+        "finish_time": "2026-04-25T16:06:49.982446",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task4-4",
+        "task_name": "task4-4",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzU3OTYzNzI2YmY2MC9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task4-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.4712560176849365,
+        "server_task_id": "14018",
+        "submission_time": "2026-04-25T16:06:49.986263",
+        "finish_time": "2026-04-25T16:06:53.457519",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task4-3",
+        "task_name": "task4-3",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2UzNWNkZjcwMWEyYS9BRi1QMTYzODktMi1GMS1tb2RlbF92Ni5wZGI="
+        ],
+        "uploaded_files": [
+            "AF-P16389-2-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task2-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.860300064086914,
+        "server_task_id": "14022",
+        "submission_time": "2026-04-25T16:19:17.599427",
+        "finish_time": "2026-04-25T16:19:19.459727",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task2-1",
+        "task_name": "task2-1",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzJjOWU5NDllY2I1OC8xRTZJLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1E6I.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task3-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.9678912162780762,
+        "server_task_id": "14024",
+        "submission_time": "2026-04-25T16:31:42.930461",
+        "finish_time": "2026-04-25T16:31:44.898352",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task3-4",
+        "task_name": "task3-4",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2VlZmVjMDUyOTBjNC9BRi1QMjQ5NDEtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P24941-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task3-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.6593940258026123,
+        "server_task_id": "14025",
+        "submission_time": "2026-04-25T16:41:00.279233",
+        "finish_time": "2026-04-25T16:41:03.938627",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task3-3",
+        "task_name": "task3-3",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2NlYjhlZjQyOThmMi9BRi1QMTYzODktMi1GMS1tb2RlbF92Ni5wZGI="
+        ],
+        "uploaded_files": [
+            "AF-P16389-2-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task5-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.600766897201538,
+        "server_task_id": "14027",
+        "submission_time": "2026-04-25T17:02:45.359988",
+        "finish_time": "2026-04-25T17:02:48.960755",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task5-1",
+        "task_name": "task5-1",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2VkZjk4ZjJhN2YwYi82b2ltX0RfTU9WLm1vbDI=",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzcyMGViMmY2MWEzMy82T0lNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "6oim_D_MOV.mol2",
+            "6OIM.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task3-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.1330230236053467,
+        "server_task_id": "14029",
+        "submission_time": "2026-04-25T17:05:54.171850",
+        "finish_time": "2026-04-25T17:05:57.304873",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task3-2",
+        "task_name": "task3-2",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzQ0Y2U4ZDUzYTJlNy9BRi1QMDc1NTAtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P07550-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task3-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.254117965698242,
+        "server_task_id": "14034",
+        "submission_time": "2026-04-25T17:24:33.740996",
+        "finish_time": "2026-04-25T17:24:36.995114",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task3-5",
+        "task_name": "task3-5",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzE3OTViMTY1ZjJmYi9BRi1QNjE2MjYtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P61626-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task1-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.002696990966797,
+        "server_task_id": "14036",
+        "submission_time": "2026-04-25T17:49:28.463008",
+        "finish_time": "2026-04-25T17:49:30.465705",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task1-1",
+        "task_name": "task1-1",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzFjZDU5OWE1Njc1MC82b2ltX0RfTU9WLm1vbDI=",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2FhMzJhOGZmNDVhOC82T0lNLnBkYg=="
+        ],
+        "uploaded_files": [
+            "6oim_D_MOV.mol2",
+            "6OIM.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task2-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.927685260772705,
+        "server_task_id": "14040",
+        "submission_time": "2026-04-25T18:17:21.606439",
+        "finish_time": "2026-04-25T18:17:24.534124",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task2-3",
+        "task_name": "task2-3",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzRhYjhmZDEyNTc2ZC8xS05BLnBkYg=="
+        ],
+        "uploaded_files": [
+            "1KNA.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task2-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.377312660217285,
+        "server_task_id": "14041",
+        "submission_time": "2026-04-25T18:26:39.219909",
+        "finish_time": "2026-04-25T18:26:42.597222",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task2-4",
+        "task_name": "task2-4",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzQ1Y2M4OTdhZTRiZC8xTE04LnBkYg=="
+        ],
+        "uploaded_files": [
+            "1LM8.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task4-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.9391238689422607,
+        "server_task_id": "14042",
+        "submission_time": "2026-04-25T18:29:48.019170",
+        "finish_time": "2026-04-25T18:29:49.958294",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task4-1",
+        "task_name": "task4-1",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzViZTE3YjJlNmI4ZC9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task2-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.521446704864502,
+        "server_task_id": "14044",
+        "submission_time": "2026-04-25T18:32:56.982467",
+        "finish_time": "2026-04-25T18:33:00.503914",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task2-5",
+        "task_name": "task2-5",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzk2NjA1ZGUwOGZlOC85R0Q2LnBkYg=="
+        ],
+        "uploaded_files": [
+            "9GD6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task2-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.8728127479553223,
+        "server_task_id": "14049",
+        "submission_time": "2026-04-25T18:45:24.150319",
+        "finish_time": "2026-04-25T18:45:26.023132",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task2-2",
+        "task_name": "task2-2",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2YzNDQ1NGM0M2UwZS8xSlNULnBkYg=="
+        ],
+        "uploaded_files": [
+            "1JST.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task5-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.5628581047058105,
+        "server_task_id": "14053",
+        "submission_time": "2026-04-25T19:00:55.815779",
+        "finish_time": "2026-04-25T19:00:59.378637",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task5-5",
+        "task_name": "task5-5",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzU5MjdhZDFmZDdhNC80VzUyLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2U0MWY1MmI2NTJmMS80dzUyX0JfQk5aLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4W52.pdb",
+            "4w52_B_BNZ.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task5-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.962925910949707,
+        "server_task_id": "14054",
+        "submission_time": "2026-04-25T19:07:10.512531",
+        "finish_time": "2026-04-25T19:07:14.475457",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task5-2",
+        "task_name": "task5-2",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzJlMjlhNDM4MmNiNC8xTTE3LnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzE0OGUxZWY2YzcwMC8xbTE3X0JfQVE0Lm1vbDI="
+        ],
+        "uploaded_files": [
+            "1M17.pdb",
+            "1m17_B_AQ4.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task1-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.980776071548462,
+        "server_task_id": "14062",
+        "submission_time": "2026-04-25T19:44:28.305624",
+        "finish_time": "2026-04-25T19:44:30.286400",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task1-3",
+        "task_name": "task1-3",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzU2NmVmM2U5MTU5OC8zUFRCLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM4MmU1MTcxZmJkZi8zcHRiX0NfQkVOLm1vbDI="
+        ],
+        "uploaded_files": [
+            "3PTB.pdb",
+            "3ptb_C_BEN.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task1-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.588736057281494,
+        "server_task_id": "14063",
+        "submission_time": "2026-04-25T19:50:42.817242",
+        "finish_time": "2026-04-25T19:50:46.405978",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task1-4",
+        "task_name": "task1-4",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2EyMWFlMTFmNWI0NS80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzFlZTg3YjhjYjM2MC80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task5-3": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 1.88889479637146,
+        "server_task_id": "14064",
+        "submission_time": "2026-04-25T20:12:23.087871",
+        "finish_time": "2026-04-25T20:12:24.976766",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task5-3",
+        "task_name": "task5-3",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzI0YTJiOWIyNGNhYy8zUFRCLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2M0NDQ2YmFiODhjZi8zcHRiX0NfQkVOLm1vbDI="
+        ],
+        "uploaded_files": [
+            "3PTB.pdb",
+            "3ptb_C_BEN.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task5-4": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 2.0385003089904785,
+        "server_task_id": "14065",
+        "submission_time": "2026-04-25T20:15:29.974069",
+        "finish_time": "2026-04-25T20:15:32.012569",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task5-4",
+        "task_name": "task5-4",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzM1MzI5OGU5NWE0MC80RUlZLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzFhZDY4MTIwMWY3MS80ZWl5X0JfWk1BLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4EIY.pdb",
+            "4eiy_B_ZMA.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task3-1": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.064634084701538,
+        "server_task_id": "14066",
+        "submission_time": "2026-04-25T20:18:37.174600",
+        "finish_time": "2026-04-25T20:18:40.239234",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task3-1",
+        "task_name": "task3-1",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wLzAzN2UwZGMxZWU5Ni9BRi1QMDQ2NzMtRjEtbW9kZWxfdjYucGRi"
+        ],
+        "uploaded_files": [
+            "AF-P04673-F1-model_v6.pdb"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task1-5": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.482210874557495,
+        "server_task_id": "14067",
+        "submission_time": "2026-04-25T20:18:40.246085",
+        "finish_time": "2026-04-25T20:18:43.728296",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task1-5",
+        "task_name": "task1-5",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2I3M2RhN2JkNDEzOC80VzUyLnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2FkNDAyMzc0MTQ2OS80dzUyX0JfQk5aLm1vbDI="
+        ],
+        "uploaded_files": [
+            "4W52.pdb",
+            "4w52_B_BNZ.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    },
+    "L3-task1-2": {
+        "success": true,
+        "status": "SERVER_COMPLETED",
+        "duration": 3.35111403465271,
+        "server_task_id": "14068",
+        "submission_time": "2026-04-25T20:34:11.719769",
+        "finish_time": "2026-04-25T20:34:15.070883",
+        "task_path": "/Users/jyhu/Desktop/HJY/2025-2026/Semaster2/sidereus/SPONGE_benchmark/L3/task1-2",
+        "task_name": "task1-2",
+        "level": "L3",
+        "file_ids": [
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2Q3ZTU3NDkzOGY2Ni8xTTE3LnBkYg==",
+            "L2RhdGEvcnVuMDEvc2N6MHNjdS9kYXRhL2FkYW0tZGF0YS90ZW1wL2I1ZmJmOGI1NTVhYS8xbTE3X0JfQVE0Lm1vbDI="
+        ],
+        "uploaded_files": [
+            "1M17.pdb",
+            "1m17_B_AQ4.mol2"
+        ],
+        "llm_model": "qwen-235b",
+        "error_message": ""
+    }
+}

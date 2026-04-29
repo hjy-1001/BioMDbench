@@ -296,7 +296,7 @@
         "checker_all_passed": true,
         "generated_files": [],
         "checker_results": [],
-        "judge_raw_output": "{\n    \"success\": false,\n    \"generated_files\": []\n}",
+        "judge_raw_output": "{\n    \"success\": \"False\",\n    \"generated_files\": []\n}",
         "judge_reason": ""
     },
     "SPONGE_lowest__L5-task3-2": {

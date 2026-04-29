@@ -9,9 +9,9 @@ DEV_SERVER_URL = "https://dev.sidereus-ai.com"
 
 # 登录凭证
 USERNAME = "admin"  # 修改为您的用户名
-PASSWORD = "E=m*c^2+!"  # 修改为您的密码
+PASSWORD = "e=mc2password1234"  # 修改为您的密码
 DEV_USERNAME = "admin"
-DEV_PASSWORD = "admin666"
+DEV_PASSWORD = "e=mc2password1234"
 
 # 任务配置
 DEFAULT_TOOLBOX = "SPONGE"  # 默认工具箱

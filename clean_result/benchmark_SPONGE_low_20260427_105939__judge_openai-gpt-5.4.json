@@ -67,6 +67,7 @@
         "judge_success": false,
         "checker_all_passed": true,
         "generated_files": [
+            "AF-P04673-F1-model_v6.pdb",
             "AF-P04673-F1-model_v6_cleaned.pdb",
             "build/input.mol2",
             "prod1_mdcrd.dat",
@@ -76,6 +77,10 @@
             "radius_of_gyration.png"
         ],
         "checker_results": [
+            {
+                "file": "AF-P04673-F1-model_v6.pdb",
+                "passed": true
+            },
             {
                 "file": "AF-P04673-F1-model_v6_cleaned.pdb",
                 "passed": true
@@ -105,7 +110,7 @@
                 "passed": true
             }
         ],
-        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": [\n    \"AF-P04673-F1-model_v6_cleaned.pdb\",\n    \"build/input.mol2\",\n    \"prod1_mdcrd.dat\",\n    \"prod1_restart_coordinate.txt\",\n    \"prod1_mdout.txt\",\n    \"radius_of_gyration_analysis.txt\",\n    \"radius_of_gyration.png\"\n  ]\n}",
+        "judge_raw_output": "{\n  \"success\": \"False\",\n  \"generated_files\": [\n    \"AF-P04673-F1-model_v6.pdb\",\n    \"AF-P04673-F1-model_v6_cleaned.pdb\",\n    \"build/input.mol2\",\n    \"prod1_mdcrd.dat\",\n    \"prod1_restart_coordinate.txt\",\n    \"prod1_mdout.txt\",\n    \"radius_of_gyration_analysis.txt\",\n    \"radius_of_gyration.png\"\n  ]\n}",
         "judge_reason": ""
     },
     "SPONGE_low__L4-task2-1": {

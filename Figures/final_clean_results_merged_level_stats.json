@@ -1,0 +1,474 @@
+{
+    "qwen3-max": {
+        "SPONGE": {
+            "label": "SPONGE (agent: qwen)",
+            "agent_model": "qwen",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 5,
+                    "failed": 0,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 100.0,
+                    "ci95": 21.72457473760405
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 22,
+                    "failed": 2,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 91.66666666666666,
+                    "ci95": 11.766691208576626
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 16,
+                    "failed": 6,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 72.72727272727273,
+                    "ci95": 17.50077084159377
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 14,
+                    "failed": 11,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 56.00000000000001,
+                    "ci95": 18.1338040167165
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 6,
+                    "failed": 4,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 60.0,
+                    "ci95": 25.95764356731519
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 3,
+                    "failed": 4,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 42.857142857142854,
+                    "ci95": 29.566442366417366
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 2,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 66,
+                "failed": 29,
+                "pending": 0,
+                "error": 1,
+                "success_rate": 68.75,
+                "ci95": 9.120624788114634
+            }
+        },
+        "SPONGE_low": {
+            "label": "SPONGE_low (agent: qwen-235b)",
+            "agent_model": "qwen-235b",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 2,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 40.0,
+                    "ci95": 32.58309183159548
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 7,
+                    "failed": 16,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 29.166666666666668,
+                    "ci95": 17.126801662272715
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 4,
+                    "failed": 18,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 18.181818181818183,
+                    "ci95": 15.605127976266372
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 8,
+                    "failed": 17,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 32.0,
+                    "ci95": 17.19254937426607
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 3,
+                    "failed": 7,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 30.0,
+                    "ci95": 24.771874626711146
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 0,
+                    "failed": 6,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 0.0,
+                    "ci95": 17.716942148760328
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 24,
+                "failed": 70,
+                "pending": 0,
+                "error": 2,
+                "success_rate": 25.0,
+                "ci95": 8.54807426932366
+            }
+        },
+        "SPONGE_lowest": {
+            "label": "SPONGE_lowest (agent: qwen-32b)",
+            "agent_model": "qwen-32b",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 0,
+                    "failed": 5,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 21.72457473760405
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 0,
+                    "failed": 24,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 6.899028791448767
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 0,
+                    "failed": 22,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 7.432976286298061
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 0,
+                    "failed": 25,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 6.659824697658936
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 0,
+                    "failed": 10,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 13.877008438330826
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 0,
+                    "failed": 7,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 17.716942148760328
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 0,
+                "failed": 96,
+                "pending": 0,
+                "error": 0,
+                "success_rate": 0.0,
+                "ci95": 1.9238473742407973
+            }
+        }
+    },
+    "openai/gpt-5.4": {
+        "SPONGE": {
+            "label": "SPONGE (agent: qwen)",
+            "agent_model": "qwen",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 5,
+                    "failed": 0,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 100.0,
+                    "ci95": 21.72457473760405
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 21,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 87.5,
+                    "ci95": 13.330016554270992
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 16,
+                    "failed": 5,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 72.72727272727273,
+                    "ci95": 17.50077084159377
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 11,
+                    "failed": 14,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 44.0,
+                    "ci95": 18.1338040167165
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 3,
+                    "failed": 7,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 30.0,
+                    "ci95": 24.771874626711146
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 1,
+                    "failed": 5,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 14.285714285714285,
+                    "ci95": 24.372777368502756
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 2,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 57,
+                "failed": 36,
+                "pending": 0,
+                "error": 3,
+                "success_rate": 59.375,
+                "ci95": 9.640577040064702
+            }
+        },
+        "SPONGE_low": {
+            "label": "SPONGE_low (agent: qwen-235b)",
+            "agent_model": "qwen-235b",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 2,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 40.0,
+                    "ci95": 32.58309183159548
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 6,
+                    "failed": 17,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 25.0,
+                    "ci95": 16.450310916382055
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 2,
+                    "failed": 20,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 9.090909090909092,
+                    "ci95": 12.642945515051002
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 4,
+                    "failed": 21,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 16.0,
+                    "ci95": 14.125333185830085
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 0,
+                    "failed": 10,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 13.877008438330826
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 0,
+                    "failed": 5,
+                    "pending": 0,
+                    "error": 2,
+                    "success_rate": 0.0,
+                    "ci95": 17.716942148760328
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 14,
+                "failed": 79,
+                "pending": 0,
+                "error": 3,
+                "success_rate": 14.583333333333334,
+                "ci95": 7.055933938922719
+            }
+        },
+        "SPONGE_lowest": {
+            "label": "SPONGE_lowest (agent: qwen-32b)",
+            "agent_model": "qwen-32b",
+            "levels": {
+                "L0": {
+                    "total": 5,
+                    "success": 0,
+                    "failed": 5,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 21.72457473760405
+                },
+                "L1": {
+                    "total": 24,
+                    "success": 0,
+                    "failed": 23,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 0.0,
+                    "ci95": 6.899028791448767
+                },
+                "L2": {
+                    "total": 22,
+                    "success": 0,
+                    "failed": 21,
+                    "pending": 0,
+                    "error": 1,
+                    "success_rate": 0.0,
+                    "ci95": 7.432976286298061
+                },
+                "L3": {
+                    "total": 25,
+                    "success": 0,
+                    "failed": 25,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 6.659824697658936
+                },
+                "L4": {
+                    "total": 10,
+                    "success": 0,
+                    "failed": 10,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 13.877008438330826
+                },
+                "L5": {
+                    "total": 7,
+                    "success": 0,
+                    "failed": 7,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 17.716942148760328
+                },
+                "L6": {
+                    "total": 3,
+                    "success": 0,
+                    "failed": 3,
+                    "pending": 0,
+                    "error": 0,
+                    "success_rate": 0.0,
+                    "ci95": 28.075304022450887
+                }
+            },
+            "overall": {
+                "total": 96,
+                "success": 0,
+                "failed": 94,
+                "pending": 0,
+                "error": 2,
+                "success_rate": 0.0,
+                "ci95": 1.9238473742407973
+            }
+        }
+    }
+}
