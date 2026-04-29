@@ -1,6 +1,6 @@
 import json
 import re
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 
@@ -126,6 +126,18 @@ def is_checker_failed(item):
         return not bool(item["passed"])
     status = str(item.get("status", "")).upper()
     return "FAIL" in status or "ERROR" in status
+
+
+def usable_generated_files(record):
+    files = record.get("generated_files", [])
+    if not isinstance(files, list):
+        return []
+    cleaned = []
+    for item in files:
+        text = str(item).strip()
+        if text and text not in {"[]", "[ ]"}:
+            cleaned.append(text)
+    return cleaned
 
 
 def shorten(text: str, limit: int = 180):
@@ -286,8 +298,10 @@ def summarize_lowest(pairs):
     level_counter = Counter()
     q_judge_true = 0
     g_judge_true = 0
-    q_checker_true = 0
-    g_checker_true = 0
+    q_effective_checker_true = 0
+    g_effective_checker_true = 0
+    q_placeholder_checker_pass = 0
+    g_placeholder_checker_pass = 0
     pending_or_error = 0
 
     examples = []
@@ -296,8 +310,12 @@ def summarize_lowest(pairs):
         level_counter[pair["level"]] += 1
         q_judge_true += int(bool_or_false(q.get("judge_success")))
         g_judge_true += int(bool_or_false(g.get("judge_success")))
-        q_checker_true += int(bool_or_false(q.get("checker_all_passed")))
-        g_checker_true += int(bool_or_false(g.get("checker_all_passed")))
+        q_usable = usable_generated_files(q)
+        g_usable = usable_generated_files(g)
+        q_effective_checker_true += int(bool_or_false(q.get("checker_all_passed")) and bool(q_usable))
+        g_effective_checker_true += int(bool_or_false(g.get("checker_all_passed")) and bool(g_usable))
+        q_placeholder_checker_pass += int(bool_or_false(q.get("checker_all_passed")) and not q_usable)
+        g_placeholder_checker_pass += int(bool_or_false(g.get("checker_all_passed")) and not g_usable)
         if q.get("status") in {"ERROR", "PENDING"} or g.get("status") in {"ERROR", "PENDING"}:
             pending_or_error += 1
 
@@ -324,8 +342,10 @@ def summarize_lowest(pairs):
         "level_counter": level_counter,
         "q_judge_true": q_judge_true,
         "g_judge_true": g_judge_true,
-        "q_checker_true": q_checker_true,
-        "g_checker_true": g_checker_true,
+        "q_effective_checker_true": q_effective_checker_true,
+        "g_effective_checker_true": g_effective_checker_true,
+        "q_placeholder_checker_pass": q_placeholder_checker_pass,
+        "g_placeholder_checker_pass": g_placeholder_checker_pass,
         "pending_or_error": pending_or_error,
         "reason_tag_counter": reason_tag_counter,
         "reason_keywords": top_keywords(reason_texts),
@@ -446,8 +466,10 @@ def build_markdown(pairs, failure_summary, disagreement_summary, lowest_summary)
         f"- `SPONGE_lowest` 总任务数：`{lowest_summary['count']}`",
         f"- `qwen3-max` 给出 `judge_success=True` 的次数：`{lowest_summary['q_judge_true']}`",
         f"- `GPT-5.4` 给出 `judge_success=True` 的次数：`{lowest_summary['g_judge_true']}`",
-        f"- `qwen3-max` 对应 `checker_all_passed=True` 的次数：`{lowest_summary['q_checker_true']}`",
-        f"- `GPT-5.4` 对应 `checker_all_passed=True` 的次数：`{lowest_summary['g_checker_true']}`",
+        f"- `qwen3-max` 在“有实际 generated_files”前提下 `checker_all_passed=True` 的次数：`{lowest_summary['q_effective_checker_true']}`",
+        f"- `GPT-5.4` 在“有实际 generated_files”前提下 `checker_all_passed=True` 的次数：`{lowest_summary['g_effective_checker_true']}`",
+        f"- `qwen3-max` 出现“checker 通过但 generated_files 为空/占位符”的次数：`{lowest_summary['q_placeholder_checker_pass']}`",
+        f"- `GPT-5.4` 出现“checker 通过但 generated_files 为空/占位符”的次数：`{lowest_summary['g_placeholder_checker_pass']}`",
         f"- 含 `ERROR/PENDING` 的任务数：`{lowest_summary['pending_or_error']}`",
         "",
         "### 3.1 失败标签",
@@ -472,6 +494,7 @@ def build_markdown(pairs, failure_summary, disagreement_summary, lowest_summary)
         "### 3.5 解释",
         "",
         "- `SPONGE_lowest` 的问题不是“Judge 太严格”，因为两位 Judge 对它都几乎没有放行；也就是说，失败是 agent 质量本身导致的，不是评委口味问题。",
+        "- 表面上一些记录会出现 `checker_all_passed=True`，但追到原始字段会发现它们往往没有任何有效 `generated_files`，甚至只返回了占位符 `[]`。这类“checker 通过”只是因为没有实际可检目标，不代表任务真的完成。",
         "- 它的典型特征是：报告内容更像流程描述或模糊总结，缺少足够可信的完成证据；即使有输出，也经常是中间产物，难以支撑完整任务完成的结论。",
         "- 这类结果经常伴随“流程不完整”“关键文件/证据缺失”“执行细节或参数错误”等标签，说明 `qwen-32b` 在这批任务上更容易在复杂多步骤流程中掉链子。",
         "- 和 `SPONGE_low` 相比，`SPONGE_lowest` 几乎没有形成可争议的边界样本，而是稳定地落在‘两个 Judge 都不买账’的区间，因此整体成功率被压到 0%。",

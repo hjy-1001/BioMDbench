@@ -161,8 +161,10 @@
 - `SPONGE_lowest` 总任务数：`96`
 - `qwen3-max` 给出 `judge_success=True` 的次数：`0`
 - `GPT-5.4` 给出 `judge_success=True` 的次数：`0`
-- `qwen3-max` 对应 `checker_all_passed=True` 的次数：`96`
-- `GPT-5.4` 对应 `checker_all_passed=True` 的次数：`38`
+- `qwen3-max` 在“有实际 generated_files”前提下 `checker_all_passed=True` 的次数：`0`
+- `GPT-5.4` 在“有实际 generated_files”前提下 `checker_all_passed=True` 的次数：`0`
+- `qwen3-max` 出现“checker 通过但 generated_files 为空/占位符”的次数：`96`
+- `GPT-5.4` 出现“checker 通过但 generated_files 为空/占位符”的次数：`38`
 - 含 `ERROR/PENDING` 的任务数：`2`
 
 ### 3.1 失败标签
@@ -211,6 +213,7 @@
 ### 3.5 解释
 
 - `SPONGE_lowest` 的问题不是“Judge 太严格”，因为两位 Judge 对它都几乎没有放行；也就是说，失败是 agent 质量本身导致的，不是评委口味问题。
+- 表面上一些记录会出现 `checker_all_passed=True`，但追到原始字段会发现它们往往没有任何有效 `generated_files`，甚至只返回了占位符 `[]`。这类“checker 通过”只是因为没有实际可检目标，不代表任务真的完成。
 - 它的典型特征是：报告内容更像流程描述或模糊总结，缺少足够可信的完成证据；即使有输出，也经常是中间产物，难以支撑完整任务完成的结论。
 - 这类结果经常伴随“流程不完整”“关键文件/证据缺失”“执行细节或参数错误”等标签，说明 `qwen-32b` 在这批任务上更容易在复杂多步骤流程中掉链子。
 - 和 `SPONGE_low` 相比，`SPONGE_lowest` 几乎没有形成可争议的边界样本，而是稳定地落在‘两个 Judge 都不买账’的区间，因此整体成功率被压到 0%。
