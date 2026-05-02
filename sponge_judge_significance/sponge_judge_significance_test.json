@@ -1,0 +1,50 @@
+{
+  "total_tasks": 96,
+  "qwen_success": 66,
+  "gpt_success": 57,
+  "qwen_success_rate": 0.6875,
+  "gpt_success_rate": 0.59375,
+  "qwen_95ci": [
+    0.5890793244654506,
+    0.7714918202277434
+  ],
+  "gpt_95ci": [
+    0.4937370157726515,
+    0.6865485565739455
+  ],
+  "contingency": {
+    "both_pass": 55,
+    "both_fail": 28,
+    "qwen_only_pass": 11,
+    "gpt_only_pass": 2
+  },
+  "mcnemar_exact": {
+    "alternative": "gpt_lower_than_qwen",
+    "one_sided_p_value": 0.01123046875,
+    "two_sided_p_value": 0.0224609375
+  },
+  "discordant_task_counts_by_level": {
+    "L1": 2,
+    "L2": 1,
+    "L3": 3,
+    "L4": 3,
+    "L5": 2
+  },
+  "qwen_only_tasks": [
+    "SPONGE__L1-task2-3",
+    "SPONGE__L1-task3-1",
+    "SPONGE__L2-task3-5",
+    "SPONGE__L3-task1-3",
+    "SPONGE__L3-task2-5",
+    "SPONGE__L3-task3-5",
+    "SPONGE__L4-task3-2",
+    "SPONGE__L4-task3-4",
+    "SPONGE__L4-task4-1",
+    "SPONGE__L5-task2-1",
+    "SPONGE__L5-task3-1"
+  ],
+  "gpt_only_tasks": [
+    "SPONGE__L1-task1-2",
+    "SPONGE__L2-task4-2"
+  ]
+}

@@ -36,19 +36,24 @@ SERVER_CHECK_INTERVAL = 180
 #         "levels": ["L0", "L1", "L2", "L3"],
 #     },
 # ]
+# TOOLBOX_VARIANTS = [
+#     {
+#         "toolbox": "SPONGE_lowest",
+#         "llm_model": "qwen-32b",
+#         "levels": ["L4", "L5", "L6"],
+#     },
+#     {
+#         "toolbox": "SPONGE_low",
+#         "llm_model": "qwen-235b",
+#         "levels": ["L4", "L5", "L6"],
+#     },
+# ]
 TOOLBOX_VARIANTS = [
     {
         "toolbox": "SPONGE_lowest",
         "llm_model": "qwen-32b",
-        "levels": ["L4", "L5", "L6"],
-    },
-    {
-        "toolbox": "SPONGE_low",
-        "llm_model": "qwen-235b",
-        "levels": ["L4", "L5", "L6"],
-    },
-]
-
+        "levels": ["L0","L1","L2","L3","L4", "L5", "L6"],
+    }]
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
