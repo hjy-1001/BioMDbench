@@ -1,0 +1,1233 @@
+{
+  "summary": {
+    "total_tasks": 96,
+    "sponge_success": 57,
+    "sponge_low_success": 14,
+    "sponge_success_rate": 59.375,
+    "sponge_low_success_rate": 14.583333333333334,
+    "success_rate_gap": 44.79166666666667,
+    "by_level": {
+      "L0": {
+        "total": 5,
+        "sponge_success": 5,
+        "sponge_low_success": 2
+      },
+      "L1": {
+        "total": 24,
+        "sponge_success": 21,
+        "sponge_low_success": 6
+      },
+      "L2": {
+        "total": 22,
+        "sponge_success": 16,
+        "sponge_low_success": 2
+      },
+      "L3": {
+        "total": 25,
+        "sponge_success": 11,
+        "sponge_low_success": 4
+      },
+      "L4": {
+        "total": 10,
+        "sponge_success": 3,
+        "sponge_low_success": 0
+      },
+      "L5": {
+        "total": 7,
+        "sponge_success": 1,
+        "sponge_low_success": 0
+      },
+      "L6": {
+        "total": 3,
+        "sponge_success": 0,
+        "sponge_low_success": 0
+      }
+    }
+  },
+  "test_result": {
+    "both_success": 13,
+    "both_fail": 38,
+    "sponge_only_success": 44,
+    "sponge_low_only_success": 1,
+    "discordant_total": 45,
+    "one_sided_p_value": 1.3073986337985843e-12,
+    "two_sided_p_value": 2.6147972675971687e-12,
+    "discordant_tasks": [
+      {
+        "task_id": "L0-task1-1",
+        "level": "L0",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L0-task1-2",
+        "level": "L0",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L0-task1-5",
+        "level": "L0",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task1-1",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task2-1",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task2-2",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-1",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-10",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-2",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-4",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-5",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-7",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-8",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task4-9",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task5-2",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task5-3",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "ERROR",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task5-4",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L1-task6",
+        "level": "L1",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task1-1",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task1-2",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task1-3",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task1-4",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task2-1",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task2-2",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task2-3",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task3-1",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task3-4",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task4-1",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task4-3",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task5-2",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task5-3",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L2-task5-4",
+        "level": "L2",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task1-2",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task2-1",
+        "level": "L3",
+        "sponge_status": "FAILED",
+        "sponge_success": false,
+        "sponge_low_status": "SUCCESS",
+        "sponge_low_success": true,
+        "discordance": "SPONGE_low success only"
+      },
+      {
+        "task_id": "L3-task2-3",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task3-1",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task3-4",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task5-2",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task5-3",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task5-4",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L3-task5-5",
+        "level": "L3",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L4-task3-1",
+        "level": "L4",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L4-task3-3",
+        "level": "L4",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L4-task4-3",
+        "level": "L4",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      },
+      {
+        "task_id": "L5-task1-3",
+        "level": "L5",
+        "sponge_status": "SUCCESS",
+        "sponge_success": true,
+        "sponge_low_status": "FAILED",
+        "sponge_low_success": false,
+        "discordance": "SPONGE success only"
+      }
+    ]
+  },
+  "task_pairs": [
+    {
+      "task_id": "L0-task1-1",
+      "level": "L0",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L0-task1-2",
+      "level": "L0",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L0-task1-3",
+      "level": "L0",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L0-task1-4",
+      "level": "L0",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L0-task1-5",
+      "level": "L0",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task1-1",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task1-2",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task1-3",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task2-1",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task2-2",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task2-3",
+      "level": "L1",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task3-1",
+      "level": "L1",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task3-2",
+      "level": "L1",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-1",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-10",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-2",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-3",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task4-4",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-5",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-6",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task4-7",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-8",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task4-9",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task5-1",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task5-2",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task5-3",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "ERROR",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task5-4",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L1-task5-5",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L1-task6",
+      "level": "L1",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task1-1",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task1-2",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task1-3",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task1-4",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task1-5",
+      "level": "L2",
+      "sponge_status": "ERROR",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task2-1",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task2-2",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task2-3",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task2-4",
+      "level": "L2",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task2-5",
+      "level": "L2",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task3-1",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task3-2",
+      "level": "L2",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task3-3",
+      "level": "L2",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task3-4",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task3-5",
+      "level": "L2",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task4-1",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task4-2",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L2-task4-3",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task5-1",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L2-task5-2",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task5-3",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L2-task5-4",
+      "level": "L2",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task1-1",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L3-task1-2",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task1-3",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task1-4",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L3-task1-5",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task2-1",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L3-task2-2",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task2-3",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task2-4",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task2-5",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task3-1",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task3-2",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task3-3",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task3-4",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task3-5",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task4-1",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task4-2",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task4-3",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task4-4",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task4-5",
+      "level": "L3",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task5-1",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "SUCCESS",
+      "sponge_low_success": true
+    },
+    {
+      "task_id": "L3-task5-2",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task5-3",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task5-4",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L3-task5-5",
+      "level": "L3",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task1-1",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task1-2",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task2-1",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task3-1",
+      "level": "L4",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task3-2",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task3-3",
+      "level": "L4",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task3-4",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task4-1",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task4-2",
+      "level": "L4",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L4-task4-3",
+      "level": "L4",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task1-1",
+      "level": "L5",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task1-2",
+      "level": "L5",
+      "sponge_status": "ERROR",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task1-3",
+      "level": "L5",
+      "sponge_status": "SUCCESS",
+      "sponge_success": true,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task2-1",
+      "level": "L5",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "ERROR",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task3-1",
+      "level": "L5",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task3-2",
+      "level": "L5",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "ERROR",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L5-task3-3",
+      "level": "L5",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L6-task1",
+      "level": "L6",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L6-task2",
+      "level": "L6",
+      "sponge_status": "FAILED",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    },
+    {
+      "task_id": "L6-task3",
+      "level": "L6",
+      "sponge_status": "ERROR",
+      "sponge_success": false,
+      "sponge_low_status": "FAILED",
+      "sponge_low_success": false
+    }
+  ]
+}
