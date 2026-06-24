@@ -8,7 +8,7 @@ def Judge_Agent(
     base_url: str = None,
 ) -> str:
     """
-    使用可配置的 OpenAI-compatible API 对回答内容进行判断。
+    Evaluate an answer with a configurable OpenAI-compatible API.
     """
     from config import Judge_model, requesty_api, requesty_base_url
 
@@ -39,6 +39,5 @@ def Judge_Agent(
 
 
 if __name__ == "__main__":
-
-    test = Judge_Agent("你好")
+    test = Judge_Agent("hello")
     print(test)

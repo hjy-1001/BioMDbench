@@ -1,0 +1,7 @@
+judge,model_a,model_b,n,model_a_only_success,model_b_only_success,mcnemar_p
+openai-gpt-5.4,Qwen3-Max,Qwen3-235B,96,44,1,2.6147972675971687e-12
+openai-gpt-5.4,Qwen3-Max,Qwen3-32B,96,45,0,5.684341886080802e-14
+openai-gpt-5.4,Qwen3-235B,Qwen3-32B,96,10,8,0.8145294189453125
+qwen3-max,Qwen3-Max,Qwen3-235B,96,46,4,4.461782054931973e-10
+qwen3-max,Qwen3-Max,Qwen3-32B,96,51,2,3.1796787425264483e-13
+qwen3-max,Qwen3-235B,Qwen3-32B,96,18,11,0.26493089646101

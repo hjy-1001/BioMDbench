@@ -1,0 +1,256 @@
+{
+  "difficulty_trend": [
+    {
+      "series": "SPONGE",
+      "agent_llm": "Qwen3-Max",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "successes": 57,
+      "success_rate": 0.59375,
+      "spearman_rho_level_vs_success": -0.5452589031649355,
+      "spearman_p": 9.23592297592809e-09,
+      "logit_slope_per_level": -1.0300765900486333,
+      "odds_ratio_per_level": 0.356979618435756,
+      "logit_p": 5.568845906921555e-06
+    },
+    {
+      "series": "SPONGE",
+      "agent_llm": "Qwen3-Max",
+      "judge": "qwen3-max",
+      "n": 96,
+      "successes": 66,
+      "success_rate": 0.6875,
+      "spearman_rho_level_vs_success": -0.41368722550210274,
+      "spearman_p": 2.7959791327537847e-05,
+      "logit_slope_per_level": -0.7083766117663824,
+      "odds_ratio_per_level": 0.4924429750538982,
+      "logit_p": 0.00016115818688118677
+    },
+    {
+      "series": "SPONGE_low",
+      "agent_llm": "Qwen3-235B",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "successes": 14,
+      "success_rate": 0.14583333333333334,
+      "spearman_rho_level_vs_success": -0.2520092016279303,
+      "spearman_p": 0.013251147883557156,
+      "logit_slope_per_level": -0.6312432607974652,
+      "odds_ratio_per_level": 0.5319300619420101,
+      "logit_p": 0.017265245831971535
+    },
+    {
+      "series": "SPONGE_low",
+      "agent_llm": "Qwen3-235B",
+      "judge": "qwen3-max",
+      "n": 96,
+      "successes": 24,
+      "success_rate": 0.25,
+      "spearman_rho_level_vs_success": -0.10403736768548731,
+      "spearman_p": 0.3130986889873275,
+      "logit_slope_per_level": -0.22603975316532873,
+      "odds_ratio_per_level": 0.7976863904764073,
+      "logit_p": 0.19536043578270879
+    },
+    {
+      "series": "SPONGE_lowest",
+      "agent_llm": "Qwen3-32B",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "successes": 12,
+      "success_rate": 0.125,
+      "spearman_rho_level_vs_success": -0.2875689885057545,
+      "spearman_p": 0.004497937942435425,
+      "logit_slope_per_level": -0.7724425720648568,
+      "odds_ratio_per_level": 0.4618835056056583,
+      "logit_p": 0.011560946054939462
+    },
+    {
+      "series": "SPONGE_lowest",
+      "agent_llm": "Qwen3-32B",
+      "judge": "qwen3-max",
+      "n": 96,
+      "successes": 17,
+      "success_rate": 0.17708333333333334,
+      "spearman_rho_level_vs_success": -0.19517236542094663,
+      "spearman_p": 0.05670084196112588,
+      "logit_slope_per_level": -0.4276420602237953,
+      "odds_ratio_per_level": 0.6520447657909823,
+      "logit_p": 0.05120068625765737
+    }
+  ],
+  "judge_agreement": [
+    {
+      "series": "SPONGE",
+      "agent_llm": "Qwen3-Max",
+      "n": 96,
+      "agreement": 0.8645833333333334,
+      "cohen_kappa": 0.7086834733893558,
+      "qwen_only_success": 11,
+      "gpt_only_success": 2,
+      "mcnemar_p": 0.0224609375
+    },
+    {
+      "series": "SPONGE_low",
+      "agent_llm": "Qwen3-235B",
+      "n": 96,
+      "agreement": 0.875,
+      "cohen_kappa": 0.6129032258064516,
+      "qwen_only_success": 11,
+      "gpt_only_success": 1,
+      "mcnemar_p": 0.00634765625
+    },
+    {
+      "series": "SPONGE_lowest",
+      "agent_llm": "Qwen3-32B",
+      "n": 96,
+      "agreement": 0.8854166666666666,
+      "cohen_kappa": 0.5555555555555556,
+      "qwen_only_success": 8,
+      "gpt_only_success": 3,
+      "mcnemar_p": 0.2265625
+    }
+  ],
+  "model_comparisons": [
+    {
+      "judge": "openai-gpt-5.4",
+      "model_a": "Qwen3-Max",
+      "model_b": "Qwen3-235B",
+      "n": 96,
+      "model_a_only_success": 44,
+      "model_b_only_success": 1,
+      "mcnemar_p": 2.6147972675971687e-12
+    },
+    {
+      "judge": "openai-gpt-5.4",
+      "model_a": "Qwen3-Max",
+      "model_b": "Qwen3-32B",
+      "n": 96,
+      "model_a_only_success": 45,
+      "model_b_only_success": 0,
+      "mcnemar_p": 5.684341886080802e-14
+    },
+    {
+      "judge": "openai-gpt-5.4",
+      "model_a": "Qwen3-235B",
+      "model_b": "Qwen3-32B",
+      "n": 96,
+      "model_a_only_success": 10,
+      "model_b_only_success": 8,
+      "mcnemar_p": 0.8145294189453125
+    },
+    {
+      "judge": "qwen3-max",
+      "model_a": "Qwen3-Max",
+      "model_b": "Qwen3-235B",
+      "n": 96,
+      "model_a_only_success": 46,
+      "model_b_only_success": 4,
+      "mcnemar_p": 4.461782054931973e-10
+    },
+    {
+      "judge": "qwen3-max",
+      "model_a": "Qwen3-Max",
+      "model_b": "Qwen3-32B",
+      "n": 96,
+      "model_a_only_success": 51,
+      "model_b_only_success": 2,
+      "mcnemar_p": 3.1796787425264483e-13
+    },
+    {
+      "judge": "qwen3-max",
+      "model_a": "Qwen3-235B",
+      "model_b": "Qwen3-32B",
+      "n": 96,
+      "model_a_only_success": 18,
+      "model_b_only_success": 11,
+      "mcnemar_p": 0.26493089646101
+    }
+  ],
+  "evaluation_ablation": [
+    {
+      "series": "SPONGE",
+      "agent_llm": "Qwen3-Max",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "hybrid_success": 57,
+      "hybrid_rate": 0.59375,
+      "judge_only_success": 60,
+      "judge_only_rate": 0.625,
+      "checker_only_success": 81,
+      "checker_only_rate": 0.84375,
+      "judge_pass_checker_fail": 3,
+      "checker_pass_judge_fail": 24
+    },
+    {
+      "series": "SPONGE",
+      "agent_llm": "Qwen3-Max",
+      "judge": "qwen3-max",
+      "n": 96,
+      "hybrid_success": 66,
+      "hybrid_rate": 0.6875,
+      "judge_only_success": 75,
+      "judge_only_rate": 0.78125,
+      "checker_only_success": 84,
+      "checker_only_rate": 0.875,
+      "judge_pass_checker_fail": 9,
+      "checker_pass_judge_fail": 18
+    },
+    {
+      "series": "SPONGE_low",
+      "agent_llm": "Qwen3-235B",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "hybrid_success": 14,
+      "hybrid_rate": 0.14583333333333334,
+      "judge_only_success": 36,
+      "judge_only_rate": 0.375,
+      "checker_only_success": 40,
+      "checker_only_rate": 0.4166666666666667,
+      "judge_pass_checker_fail": 22,
+      "checker_pass_judge_fail": 26
+    },
+    {
+      "series": "SPONGE_low",
+      "agent_llm": "Qwen3-235B",
+      "judge": "qwen3-max",
+      "n": 96,
+      "hybrid_success": 24,
+      "hybrid_rate": 0.25,
+      "judge_only_success": 55,
+      "judge_only_rate": 0.5729166666666666,
+      "checker_only_success": 48,
+      "checker_only_rate": 0.5,
+      "judge_pass_checker_fail": 31,
+      "checker_pass_judge_fail": 24
+    },
+    {
+      "series": "SPONGE_lowest",
+      "agent_llm": "Qwen3-32B",
+      "judge": "openai-gpt-5.4",
+      "n": 96,
+      "hybrid_success": 12,
+      "hybrid_rate": 0.125,
+      "judge_only_success": 12,
+      "judge_only_rate": 0.125,
+      "checker_only_success": 43,
+      "checker_only_rate": 0.4479166666666667,
+      "judge_pass_checker_fail": 0,
+      "checker_pass_judge_fail": 31
+    },
+    {
+      "series": "SPONGE_lowest",
+      "agent_llm": "Qwen3-32B",
+      "judge": "qwen3-max",
+      "n": 96,
+      "hybrid_success": 17,
+      "hybrid_rate": 0.17708333333333334,
+      "judge_only_success": 55,
+      "judge_only_rate": 0.5729166666666666,
+      "checker_only_success": 58,
+      "checker_only_rate": 0.6041666666666666,
+      "judge_pass_checker_fail": 38,
+      "checker_pass_judge_fail": 41
+    }
+  ]
+}

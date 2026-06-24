@@ -1,0 +1,7 @@
+judge,agent_llm,n,hybrid_success,hybrid_rate_percent,judge_only_success,judge_only_rate_percent,checker_only_success,checker_only_rate_percent,judge_pass_checker_fail,checker_pass_judge_fail
+openai-gpt-5.4,Qwen3-Max,96,57,59.375,60,62.500,81,84.375,3,24
+openai-gpt-5.4,Qwen3-235B,96,14,14.583,36,37.500,40,41.667,22,26
+openai-gpt-5.4,Qwen3-32B,96,12,12.500,12,12.500,43,44.792,0,31
+qwen3-max,Qwen3-Max,96,66,68.750,75,78.125,84,87.500,9,18
+qwen3-max,Qwen3-235B,96,24,25.000,55,57.292,48,50.000,31,24
+qwen3-max,Qwen3-32B,96,17,17.708,55,57.292,58,60.417,38,41

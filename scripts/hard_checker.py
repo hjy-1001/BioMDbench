@@ -1,26 +1,25 @@
 '''
 This script is used to check the file existence of a given file path returned by the LLM.
 '''
-import requests
 import json
 import os
 import fnmatch
+import requests
 
-# 目标 URL (不包含问号后的参数)
+# Target URLs without query parameters.
 dev_url ="https://dev.sidereus-ai.com/api/file/list"
 url = "https://sidereus-ai.com/api/file/list"
 
 
-# 请求头 Headers
+# Request headers.
 headers = {
     "accept": "*/*",
-    "accept-language": "zh",
-    # 这是最重要的部分，包含了你的身份验证 Token
-    "authorization": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJ1c2VybmFtZSI6ImFkbWluIiwiZXhwIjoxNzcwMTc2NTA0fQ.LY6GQB_F5X-0VYJnrEF0vv2aMTadP33Maqqqi1DetlU",
+    "accept-language": "en",
+    "authorization": os.getenv("SIDEREUS_AUTHORIZATION", ""),
     "content-type": "application/json",
-    # Referer 通常用于防盗链检查
+    # Referer is often required by server-side request validation.
     "referrer": dev_url,
-    # 模拟浏览器的 User-Agent (建议加上，防止被服务器拒绝)
+    # Browser-like User-Agent to reduce server-side request rejection.
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 def check_file_existence(taskID, file_path: str) -> bool:
@@ -150,10 +149,6 @@ if __name__ == "__main__":
     test_case2=("9143", "build")
     # Test case 3: Relative path with pattern
     test_case3=("9178", "./build/input_*")
-    # Test case 4: Absolute path (File)
-    test_case4=("9143", "/data/run01/scz0scu/data/adam-data/1/9143/AF-P24941-F1-model_v6.pdb")
-    # Test case 5: Absolute path (Directory)
-    test_case5=("9143", "/data/run01/scz0scu/data/adam-data/1/9143/build")
 
     print("--- Running Test Case 1 ---")
     check_file_existence(test_case1[0], test_case1[1])
@@ -161,7 +156,3 @@ if __name__ == "__main__":
     check_file_existence(test_case2[0], test_case2[1])
     print("\n--- Running Test Case 3 ---")
     check_file_existence(test_case3[0], test_case3[1])
-    print("\n--- Running Test Case 4 ---")
-    check_file_existence(test_case4[0], test_case4[1])
-    print("\n--- Running Test Case 5 ---")
-    check_file_existence(test_case5[0], test_case5[1])
