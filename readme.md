@@ -10,7 +10,7 @@ Supplementary_Data/         # survey and task-list supplementary files
 server_results/
   main_benchmark/           # final judged JSON files for all model series
   failure_analysis/         # task-level failure-mode annotations
-  methodology_validation/   # regenerated statistical validation tables
+  methodology_validation/   # statistical validation outputs
 figures/                    # Figure 3/4 exports, panel exports, plotted data
 scripts/
   analysis/                 # statistical analyses used in the paper
@@ -36,9 +36,13 @@ server_results/main_benchmark/
 
 Each final JSON contains 96 task-level records.
 
+## BioMDbench Task Descriptions
+
+The detailed BioMDbench task descriptions are provided in `Supplementary_Data/Supplementary_Data2/task.md`. 
+
 ## Environment
 
-The analysis scripts were tested in a Python 3.10 conda environment named `MD_benchmark`.
+You can run the benchmark in a conda environment using `requirements.txt`.
 
 ```bash
 conda create -n MD_benchmark python=3.10
@@ -50,32 +54,17 @@ pip install -r requirements.txt
 
 Benchmark submission requires a Sidereus account and judge-model API keys. Register at [https://sidereus-ai.com/](https://sidereus-ai.com/). If you encounter registration or login issues, contact `chemczy@stu.pku.edu.cn`.
 
-API configuration is centralized in `scripts/config.py`, which reads variables from a local `.env` file at the repository root. The `.env` file is ignored by git. Create or edit `.env` with the following fields:
+Copy the provided environment template and fill in your Sidereus login and API keys:
 
 ```bash
-SERVER_URL=https://sidereus-ai.com
-USERNAME=<your_sidereus_username>
-PASSWORD=<your_sidereus_password>
-
-REQUESTY_API=<your_requesty_api_key>
-REQUESTY_BASE_URL=https://router.requesty.ai/v1
-JUDGE_MODEL=openai/gpt-5.4
-
-QWEN_API=<your_dashscope_or_qwen_api_key>
-QWEN_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-QWEN_MAX_MODEL=qwen3-max
-
-DEFAULT_TOOLBOX=SPONGE
-DEFAULT_WORKSPACE_ID=
-MAX_WAIT_TIME=3600
-CHECK_INTERVAL=5
+cp .env.example .env
 ```
 
-Do not commit `.env` or any generated online-run outputs.
+`scripts/config.py` reads the credentials and API settings from `.env`.
 
-## Local Reproduction From Released Results
+## Reproducing Released Results
 
-These commands do not submit new benchmark tasks. They reproduce the paper analyses and figures from the final JSON files in `server_results/main_benchmark/`.
+Run the following commands to reproduce the paper analyses and figures from the final JSON files:
 
 ```bash
 python scripts/evaluation/smoke_test_pipeline.py
@@ -94,14 +83,40 @@ Expected outputs:
 - `figures/figure3_plotted_data.csv`
 - `figures/figure4_ablation_data.csv`
 
-The smoke test verifies that all three model series have two final judged files, each with 96 task records, and that the figure source files and panel exports exist.
+## Running A Full Benchmark
 
-## Sidereus Online Smoke Test
+Before launching a full benchmark, run one L0 task for each model series to check Sidereus login, file upload, task submission, and model selection.
 
-To verify that your Sidereus credentials, file upload, and task-submission pathway work, run a one-task L0 smoke test. All smoke-test outputs should be written to `test_run/`, which is ignored by git.
+The benchmark uses the following toolbox and model identifiers:
+
+| Model series | Toolbox | `--llm_model` |
+| --- | --- | --- |
+| Qwen3-Max | `SPONGE` | `qwen` |
+| Qwen3-235B | `SPONGE_low` | `qwen-235b` |
+| Qwen3-32B | `SPONGE_lowest` | `qwen-32b` |
 
 ```bash
-mkdir -p test_run/sidereus_smoke
+mkdir -p test_run/sidereus_smoke/qwen3_max
+python scripts/evaluation/run_benchmark_toolbox_variants.py \
+  --toolbox SPONGE \
+  --llm_model qwen \
+  --levels L0 \
+  --max_tasks 1 \
+  --max_active_tasks 1 \
+  --check_interval 30 \
+  --result_dir test_run/sidereus_smoke/qwen3_max
+
+mkdir -p test_run/sidereus_smoke/qwen3_235b
+python scripts/evaluation/run_benchmark_toolbox_variants.py \
+  --toolbox SPONGE_low \
+  --llm_model qwen-235b \
+  --levels L0 \
+  --max_tasks 1 \
+  --max_active_tasks 1 \
+  --check_interval 30 \
+  --result_dir test_run/sidereus_smoke/qwen3_235b
+
+mkdir -p test_run/sidereus_smoke/qwen3_32b
 python scripts/evaluation/run_benchmark_toolbox_variants.py \
   --toolbox SPONGE_lowest \
   --llm_model qwen-32b \
@@ -109,36 +124,48 @@ python scripts/evaluation/run_benchmark_toolbox_variants.py \
   --max_tasks 1 \
   --max_active_tasks 1 \
   --check_interval 30 \
-  --server_timeout_minutes 5 \
-  --result_dir test_run/sidereus_smoke
+  --result_dir test_run/sidereus_smoke/qwen3_32b
 ```
 
-This command submits only one task. If the server-side MD run is not complete within the local timeout, the generated submission JSON may contain `SERVER_TIMEOUT`; this is sufficient for checking login, upload, and submission mechanics. Use `scripts/evaluation/run_final_results_eval.py` only after the submitted task is server-completed and after you have explicit approval to send benchmark content and agent outputs to external judge APIs.
+Each command submits one task. `--check_interval` controls server-status polling, not task runtime. Run `scripts/evaluation/run_final_results_eval.py` only for `SERVER_COMPLETED` records and only when external judge evaluation is permitted for the submitted content.
 
-## Running A Full Benchmark
+`run_benchmark_toolbox_variants.py` accepts the following key arguments:
 
-The full benchmark can take a long time because higher-level tasks may run MD simulations on the server. Use a separate output directory, preferably under `test_run/`, when generating new runs.
+| Argument | Meaning |
+| --- | --- |
+| `--toolbox` | Sidereus toolbox name used by the agent run. In this benchmark, use `SPONGE`, `SPONGE_low`, or `SPONGE_lowest` for Qwen3-Max, Qwen3-235B, or Qwen3-32B, respectively. |
+| `--llm_model` | Agent LLM identifier sent to Sidereus. In this benchmark, use `qwen`, `qwen-235b`, or `qwen-32b`. |
+| `--levels` | Benchmark levels to submit, such as `L0` for a smoke test or `L0 L1 L2 L3 L4 L5 L6` for the full benchmark. |
+| `--max_tasks` | Total number of selected benchmark tasks to submit after level filtering. `--max_tasks 1` means submit only the first selected task. The default `0` means submit all selected tasks. |
+| `--max_active_tasks` | Maximum number of server-side tasks allowed to run at the same time. This controls concurrency, not the total number of tasks. For example, `--max_tasks 96 --max_active_tasks 12` submits 96 tasks in total, but keeps at most 12 active on the server at once. |
+| `--check_interval` | Number of seconds between automatic server-status checks while the runner is active. This is not a timeout. |
+| `--result_dir` | Directory for generated submission JSON files. |
+
+The runner writes a submission JSON file containing the Sidereus `server_task_id`, submission metadata, status fields, message counts, and completion timestamps. Active tasks are queried every `--check_interval` seconds and the JSON is updated in place. Server-side tasks can also be inspected from the Sidereus web interface using the recorded `server_task_id`.
+
+The full benchmark can take many hours because higher-level tasks may run MD simulations on the server. Write new online-run outputs to a separate directory such as `test_run/<model_series>_full`.
 
 ```bash
 python scripts/evaluation/run_benchmark_toolbox_variants.py \
-  --toolbox SPONGE_lowest \
-  --llm_model qwen-32b \
+  --toolbox <toolbox> \
+  --llm_model <llm_model> \
   --levels L0 L1 L2 L3 L4 L5 L6 \
   --max_active_tasks 12 \
   --check_interval 180 \
-  --server_timeout_minutes 180 \
-  --result_dir test_run/qwen3_32b_full
+  --result_dir test_run/<model_series>_full
 ```
 
 After all tasks are server-completed, judge the completed submission JSON:
 
 ```bash
 python scripts/evaluation/run_final_results_eval.py \
-  --input_json test_run/qwen3_32b_full/<submission>.json \
-  --output_dir test_run/qwen3_32b_full/evaluated
+  --input_json test_run/qwen3_max_full/<submission>.json \
+  --output_dir test_run/qwen3_max_full/evaluated
 ```
 
-External judge calls send task prompts and agent outputs to judge APIs. Use them only when this is acceptable for the data being evaluated.
+For Qwen3-235B and Qwen3-32B runs, replace the input JSON and output directory with the corresponding `test_run/qwen3_235b_full/` or `test_run/qwen3_32b_full/` path.
+
+External judge calls send task prompts and agent outputs to judge APIs.
 
 ## Inspecting Released Results
 
@@ -150,4 +177,4 @@ Use these files for manuscript-level verification:
 - Failure-mode annotations: `server_results/failure_analysis/sponge_gpt_failure_reasons_current.json`
 - Statistical validation: `server_results/methodology_validation/methodology_validation.md`
 
-Task definitions are available in `Supplementary_Data/Supplementary_Data2/task.md` and `Supplementary_Data/Supplementary_Data2/task.xlsx`.
+Task definitions are available in `Supplementary_Data/Supplementary_Data2/task.md`.
