@@ -1,0 +1,55 @@
+configuration,task_id,primary_reason
+qwen3_max,L1-task2-3,Physical model or sampling limitations
+qwen3_max,L1-task3-1,Incomplete workflow closure
+qwen3_max,L1-task3-2,Missing outputs or file check failure
+qwen3_max,L2-task1-5,Missing or invalid final report
+qwen3_max,L2-task2-4,Physical model or sampling limitations
+qwen3_max,L2-task2-5,Missing outputs or file check failure
+qwen3_max,L2-task3-2,Physical model or sampling limitations
+qwen3_max,L2-task3-3,Missing outputs or file check failure
+qwen3_max,L2-task3-5,Physical model or sampling limitations
+qwen3_max,L3-task1-3,Physical model or sampling limitations
+qwen3_max,L3-task1-5,Insufficient quantitative evidence
+qwen3_max,L3-task2-1,Missing outputs or file check failure
+qwen3_max,L3-task2-2,Physical model or sampling limitations
+qwen3_max,L3-task2-4,Physical model or sampling limitations
+qwen3_max,L3-task2-5,Missing outputs or file check failure
+qwen3_max,L3-task3-2,Stopped after feasibility check
+qwen3_max,L3-task3-3,Protocol or steps unmet
+qwen3_max,L3-task3-5,Physical model or sampling limitations
+qwen3_max,L3-task4-1,Incomplete post-processing
+qwen3_max,L3-task4-2,Incomplete post-processing
+qwen3_max,L3-task4-3,Incomplete post-processing
+qwen3_max,L3-task4-4,Incomplete post-processing
+qwen3_max,L3-task4-5,Incomplete post-processing
+qwen3_max,L4-task1-1,Incomplete post-processing
+qwen3_max,L4-task1-2,Missing or invalid final report
+qwen3_max,L4-task2-1,Protocol or steps unmet
+qwen3_max,L4-task3-2,Custom analysis missing
+qwen3_max,L4-task3-4,Custom analysis missing
+qwen3_max,L4-task4-1,Insufficient quantitative evidence
+qwen3_max,L4-task4-2,Incomplete post-processing
+qwen3_max,L5-task1-1,Missing or invalid final report
+qwen3_max,L5-task1-2,Protocol or steps unmet
+qwen3_max,L5-task2-1,Missing outputs or file check failure
+qwen3_max,L5-task3-1,Missing or invalid final report
+qwen3_max,L5-task3-2,Custom analysis missing
+qwen3_max,L5-task3-3,Custom analysis missing
+qwen3_max,L6-task1,Protocol or steps unmet
+qwen3_max,L6-task2,Missing or invalid final report
+qwen3_max,L6-task3,Missing or invalid final report
+codex_sponge,L1-task2-2,Missing outputs or file check failure
+codex_sponge,L1-task2-3,Missing outputs or file check failure
+codex_sponge,L1-task3-2,Controller interruption
+codex_sponge,L1-task4-6,Missing outputs or file check failure
+codex_sponge,L1-task5-1,Physical model or sampling limitations
+codex_sponge,L2-task3-1,Physical model or sampling limitations
+codex_sponge,L2-task3-5,Physical model or sampling limitations
+codex_sponge,L2-task4-2,Physical model or sampling limitations
+codex_sponge,L2-task4-3,Physical model or sampling limitations
+codex_sponge,L3-task3-4,Physical model or sampling limitations
+codex_sponge,L3-task4-2,Physical model or sampling limitations
+codex_sponge,L4-task1-2,Physical model or sampling limitations
+codex_sponge,L4-task2-1,Physical model or sampling limitations
+codex_sponge,L5-task3-3,Physical model or sampling limitations
+codex_sponge,L6-task1,Protocol or steps unmet
