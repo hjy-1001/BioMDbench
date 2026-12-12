@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 from collections import Counter
@@ -19,6 +20,43 @@ LEVELS = tuple(f"L{i}" for i in range(7))
 FAILURE_GROUPS = ("qwen3_max", "codex_sponge")
 
 
+def check_codex_record(key, row):
+    """Replay the released judge decisions and file-check aggregation offline."""
+    if row["run_status"] != "agent_completed":
+        fields = ("agent_response", "agent_response_sha256", "public_response_sha256",
+                  "judge_raw_output", "reason", "generated_files", "checker_results",
+                  "skipped_file_entries", "file_checks_failed", "file_entries_checked",
+                  "file_entries_skipped", "judge_request_model", "file_check_backend")
+        if row["status"] != "ERROR" or any(row[f] is not None for f in fields):
+            raise ValueError(f"Unexpected evaluation for {key}")
+        return
+    if row["status"] not in ("SUCCESS", "FAILED") or not row["agent_response_sha256"]:
+        raise ValueError(f"Report and score disagree for {key}")
+    digest = hashlib.sha256(row["agent_response"].encode("utf-8")).hexdigest()
+    if digest != row["public_response_sha256"]:
+        raise ValueError(f"Public report hash mismatch for {key}")
+    reply = json.loads(row["judge_raw_output"])
+    verdict = reply["success"]
+    if isinstance(verdict, str):
+        verdict = verdict.lower() == "true"
+    files = reply["generated_files"]
+    if not isinstance(files, list):
+        files = [files] if files else []
+    if verdict is not row["judge_success"] or reply["reason"] != row["reason"] or files != row["generated_files"]:
+        raise ValueError(f"Judge output mismatch for {key}")
+    checks = row["checker_results"]
+    checked = [p for p in files if p and len(p) <= 255]
+    skipped = [p for p in files if not p or len(p) > 255]
+    if checked != [r["file"] for r in checks] or skipped != row["skipped_file_entries"]:
+        raise ValueError(f"File list mismatch for {key}")
+    if any(not isinstance(r["passed"], bool) for r in checks):
+        raise ValueError(f"Non-boolean file check for {key}")
+    failures = sum(not r["passed"] for r in checks)
+    counts = (row["file_entries_checked"], row["file_entries_skipped"], row["file_checks_failed"])
+    if counts != (len(checked), len(skipped), failures) or row["checker_all_passed"] is not (failures == 0):
+        raise ValueError(f"File check mismatch for {key}")
+
+
 def load_scores(config, judge, tasks):
     path = RESULTS / "main_benchmark" / config / f"benchmark_final__judge_{judge}.json"
     rows = {}
@@ -31,16 +69,7 @@ def load_scores(config, judge, tasks):
         if config.startswith("codex_"):
             if key != f"{config}__{task}" or row["judge_model"] != judge:
                 raise ValueError(f"Configuration or judge mismatch for {key}")
-            scored = row["run_status"] == "agent_completed"
-            if scored != (status in ("SUCCESS", "FAILED")) or bool(row["agent_response_sha256"]) != scored:
-                raise ValueError(f"Report and score disagree for {key}")
-            if scored:
-                if not 0 <= row["file_checks_failed"] <= row["file_entries_checked"]:
-                    raise ValueError(f"Invalid number of checks for {key}")
-                if checker is not (row["file_checks_failed"] == 0):
-                    raise ValueError(f"File check mismatch for {key}")
-            elif any(row[f] is not None for f in ("file_entries_checked", "file_entries_skipped", "file_checks_failed")):
-                raise ValueError(f"Unexpected file counts for {key}")
+            check_codex_record(key, row)
         if status in ("SUCCESS", "FAILED"):
             if not isinstance(verdict, bool) or not isinstance(checker, bool):
                 raise ValueError(f"Missing component for {key}")
@@ -109,7 +138,7 @@ def tables():
             failed.update((config, t) for t in tasks if not first[t]["success"])
         if config.startswith("codex_"):
             for t in tasks:
-                for field in ("run_status", "agent_response_sha256", "engine", "llm_model",
+                for field in ("run_status", "agent_response_sha256", "public_response_sha256", "engine", "llm_model",
                               "reasoning_effort", "wall_time_limit_seconds"):
                     if first[t][field] != second[t][field]:
                         raise ValueError(f"Different runs for the two judges at {config} {t}")

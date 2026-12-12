@@ -47,18 +47,11 @@ The first command checks the released tables against all ten score files and the
 
 We used Codex CLI `0.165.0-alpha.1.2` with the requested model `gpt-6.1-sol` and reasoning effort `high`. Each task–engine pair ran in a fresh process and workspace using the [original task prompt and inputs](https://github.com/hjy-1001/BioMDbench/tree/d84c7c9fce5b26688ee3c58bba2b84a2a135cc00/BioMDbench) and general instructions for the engine and computing environment.
 
-**Pass@1** uses the first attempt in which the model started. Codex could correct errors within that attempt. Of 192 attempts, 189 produced reports. Both judges evaluated each of these reports, giving 378 judgments. Three attempts ended before a final report and counted as unsuccessful under all scoring criteria.
+**Pass@1** uses the first attempt in which the model started. Codex could correct errors within that attempt. A task passes when both the judge and the file checker accept the result.
 
-| MD engine | Task | Run status |
-| --- | --- | --- |
-| SPONGE | L1-task3-2 | `controller_interrupted` |
-| GROMACS | L1-task5-5 | `controller_interrupted` |
-| GROMACS | L3-task3-3 | `agent_error` |
+The [SPONGE](server_results/main_benchmark/codex_sponge/) and [GROMACS](server_results/main_benchmark/codex_gromacs/) results include the final agent reports, judge replies, explanations, generated file lists and individual file checks. We replaced cluster workspace prefixes with public paths while preserving filenames and scoring decisions.
 
-The four Codex JSON files contain scores and run metadata. Raw reports, trajectories and execution logs are excluded. Each key ends in the benchmark task ID, for example `codex_sponge__L3-task1-1`. The two judges share the same report hash (`agent_response_sha256`) for each completed attempt.
-
-- `success` is true when both `judge_success` and `checker_all_passed` are true. A run without a report has `status` set to `ERROR`, `success` set to false, and null component scores.
-- The checker tests file entries extracted by each judge. The records give the numbers of checked, skipped and failed entries. Under the original rule, zero failed checks yields a checker pass even if no entry was checked. This occurred once for Codex with SPONGE on `L1-task5-2` under the Qwen3-Max judge. Its only entry was skipped.
+See the [Codex reproduction guide](scripts/codex/USAGE.md) for the record format and instructions for running and scoring new tasks on a Slurm cluster.
 
 ## Repository Layout
 
@@ -74,6 +67,7 @@ figures/
   panels/                   # original SPONGE Agent panels
 scripts/
   analysis/                 # statistical analyses used in the paper
+  codex/                    # Codex execution and scoring on Slurm
   evaluation/               # benchmark submission and judging scripts
   figures/                  # Figure 3/4 plotting scripts
 requirements.txt
