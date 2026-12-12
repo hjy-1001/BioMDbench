@@ -1,0 +1,11 @@
+primary_reason,qwen3_max,codex_sponge
+Physical model or sampling limitations,8,10
+Incomplete post-processing,7,0
+Missing outputs or file check failure,6,3
+Missing or invalid final report,6,0
+Protocol or steps unmet,4,1
+Custom analysis missing,4,0
+Insufficient quantitative evidence,2,0
+Incomplete workflow closure,1,0
+Stopped after feasibility check,1,0
+Controller interruption,0,1

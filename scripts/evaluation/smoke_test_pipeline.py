@@ -27,6 +27,8 @@ MODEL_DIRS = {
     "qwen3_max": ROOT / "server_results" / "main_benchmark" / "qwen3_max",
     "qwen3_235b": ROOT / "server_results" / "main_benchmark" / "qwen3_235b",
     "qwen3_32b": ROOT / "server_results" / "main_benchmark" / "qwen3_32b",
+    "codex_sponge": ROOT / "server_results" / "main_benchmark" / "codex_sponge",
+    "codex_gromacs": ROOT / "server_results" / "main_benchmark" / "codex_gromacs",
 }
 JUDGES = ["openai-gpt-5.4", "qwen3-max"]
 
@@ -159,7 +161,7 @@ def check_figure3_sources():
         "figure3_rows": len(rows),
         "figure4_ablation_rows": len(ablation_rows),
         "panel_files": len(panel_paths),
-        "model_series": len(MODEL_DIRS),
+        "model_series": len({row["agent_llm"] for row in rows}),
     }
 
 
